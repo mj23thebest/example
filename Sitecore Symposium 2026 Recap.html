@@ -1,1 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitecore Symposium 2026 Recap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Saira:wght@400;500;600&display=swap">
+<style>
+/* VOICE   occasion: a confident conference-recap newscast, lively but credible
+   IDEA    a virtual TV studio's program feed, with the producer's rundown sheet underneath
+   PICTURE the studio: Kai at a curved glass desk before a dawn skyline with Orlando palms, a holographic story panel, lower third and ticker
+   COLOUR  sea-ink #03141a ground, ice light #8ff4ff, pearl #eaf4f6 text, solar orange #ff7a2f for numerals and on-air cues
+   TYPE    Saira Condensed 700-800 for numerals, straps and headlines; Saira for captions and body text
+   LAYOUT  laptop: 16:9 feed (Kai left, panel and captions right), controls, two-column rundown; phone: tall feed, Kai above the panel */
+:root{color-scheme:dark;--bg:#03141a;--bg2:#072029;--ink:#eaf4f6;--mute:#a9c4cb;--ice:#8ff4ff;--sun:#ff7a2f;--sun2:#ffb36b;--edge:rgba(143,244,255,.16);--disp:"Saira Condensed","Arial Narrow","Roboto Condensed",system-ui,sans-serif;--text:"Saira",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-family:var(--disp);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--ice)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun2);outline-offset:2px}
+.band{padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+<symbol id="i-tower" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M26 58l6-30 6 30M28.5 47h7M27.5 53h9"/><path d="M23 17a13 13 0 0 0 0 18M41 17a13 13 0 0 1 0 18M16 11a22 22 0 0 0 0 30M48 11a22 22 0 0 1 0 30"/></g><circle cx="32" cy="26" r="4.5" style="fill:var(--sun)"/></symbol>
+<symbol id="i-end" viewBox="0 0 64 64"><path d="M14 33l12 12 24-26" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-wire" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6v10M40 6v10"/><path d="M17 16h30v9a15 15 0 0 1-30 0z"/><path d="M32 40v6c0 7-5 11-12 11H6"/></g><path d="M47 44l8-12v8h6l-8 12v-8z" style="fill:var(--sun)"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8h24v16a12 12 0 0 1-24 0z"/><path d="M20 13h-7c0 9 3 13 9 14M44 13h7c0 9-3 13-9 14"/><path d="M32 36v8M22 56h20M26 56l2-12h8l2 12"/></g><path d="M32 12.5L33.53 16.9L38.18 16.99L34.47 19.8L35.82 24.26L32 21.6L28.18 24.26L29.53 19.8L25.82 16.99L30.47 16.9Z" style="fill:var(--sun)"/></symbol>
+<symbol id="i-scope" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M27 33H20l-9 8v-8H9a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v10"/><circle cx="41" cy="38" r="12"/><path d="M50 47l9 9"/></g><circle cx="41" cy="38" r="4.5" style="fill:var(--sun)"/></symbol>
+<symbol id="i-shield" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6l20 7v15c0 13-8 23-20 29-12-6-20-16-20-29V13z"/><path d="M32 19v15"/></g><circle cx="32" cy="42.5" r="3.2" style="fill:var(--sun)"/></symbol>
+<symbol id="i-click" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 16v34l8-8 6 14 6-3-6-14h11z"/><path d="M24 3v7M12.5 7.5l4.5 4.5M9 16h7"/></g><path d="M9 57L57 9" fill="none" style="stroke:var(--sun)" stroke-width="3.4" stroke-linecap="round"/></symbol>
+<symbol id="i-net" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="6"/><circle cx="52" cy="13" r="6"/><circle cx="12" cy="51" r="6"/><circle cx="52" cy="51" r="6"/><path d="M16.5 17.5l9 9M47.5 17.5l-9 9M16.5 46.5l9-9M47.5 46.5l-9-9"/></g><circle cx="32" cy="32" r="7.5" style="fill:var(--sun)"/></symbol>
+<symbol id="i-dash" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="54" height="40" rx="5"/><path d="M24 57h16M32 48v9"/><rect x="11" y="14" width="18" height="12" rx="2"/><rect x="35" y="14" width="18" height="12" rx="2"/><rect x="11" y="30" width="18" height="12" rx="2"/></g><path d="M36 41l5-5 4 3 7-8" fill="none" style="stroke:var(--sun)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chat" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 7h26a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H21l-9 8v-8h-1a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z"/><path d="M48 24h5a5 5 0 0 1 5 5v13a5 5 0 0 1-5 5h-1v8l-9-8H32a5 5 0 0 1-5-5v-6"/></g><circle cx="15" cy="19" r="2.4" style="fill:var(--sun)"/><circle cx="24" cy="19" r="2.4" style="fill:var(--sun)"/><circle cx="33" cy="19" r="2.4" style="fill:var(--sun)"/></symbol>
+<symbol id="i-iq" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 45c0-6-9-10-9-21a17 17 0 0 1 34 0c0 11-9 15-9 21z"/><path d="M25 51h14M28 57h8"/></g><path d="M32 13l2.8 8.2L43 24l-8.2 2.8L32 35l-2.8-8.2L21 24l8.2-2.8z" style="fill:var(--sun)"/></symbol>
+<symbol id="i-agent" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="19" width="36" height="28" rx="9"/><path d="M27 19v-7"/><circle cx="20" cy="32" r="3.2"/><circle cx="34" cy="32" r="3.2"/><path d="M21 40h12M5 29v8M49 29v8"/></g><circle cx="27" cy="9" r="3.2" style="fill:var(--sun)"/><path d="M43 47l6 6 11-13" fill="none" style="stroke:var(--sun)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<style>
+.top{padding-top:18px;padding-bottom:14px}
+.top .wrap{display:flex;align-items:center;gap:14px}
+.mark{width:36px;height:36px;flex:none}
+.snd{flex:none;width:40px;height:40px;margin-left:auto}
+.snd.gone{display:none}
+.top h1{font-size:clamp(24px,3.4vw,38px);font-weight:800}
+.top p{margin:3px 0 0;color:var(--mute);font-size:15px;line-height:1.4}
+@media (max-width:600px){.top{padding-top:12px;padding-bottom:10px}.top p{display:none}.mark{width:30px;height:30px}}
+</style>
+<header class="top band"><div class="wrap">
+<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="rgba(143,244,255,.3)" stroke-width="3"/><path d="M16 4a12 12 0 1 1-12 12" fill="none" style="stroke:var(--sun)" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="16" r="4.5" style="fill:var(--ice)"/></svg>
+<div><h1>Sitecore Symposium 2026: The Recap</h1><p>Virtual anchor Kai Chen recaps Sitecore Symposium 2026 in Orlando, Florida.</p></div>
+<span class="snd" id="sndSlot"></span>
+</div></header>
+
+<style>
+.feed{scroll-margin-top:8px}
+.feed .wrap{container-type:inline-size}
+.feed .wrap{max-width:max(600px,min(1240px,calc((100svh - 210px) * 16 / 9)))}
+.stage{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;isolation:isolate;background:#020e13;box-shadow:0 0 0 1px var(--edge);--hz:63%}
+.sky{position:absolute;inset:0;background:radial-gradient(55% 30% at 74% var(--hz),rgba(255,122,47,.46),rgba(255,122,47,0) 72%),radial-gradient(35% 28% at 18% 22%,rgba(143,244,255,.12),transparent 70%),linear-gradient(#020b10 0%,#042029 42%,#0b3c48 var(--hz),#03161c calc(var(--hz) + .2%),#010a0e)}
+.city{position:absolute;left:0;width:100%;height:30%;bottom:calc(100% - var(--hz));z-index:1}
+.city .bl{animation:bl 2.6s steps(1) infinite}
+@keyframes bl{50%{opacity:.12}}
+.floor{position:absolute;left:-45%;right:-45%;top:var(--hz);bottom:-4%;overflow:hidden;z-index:1;transform:perspective(240px) rotateX(60deg);transform-origin:50% 0;-webkit-mask-image:linear-gradient(transparent,#000 40%);mask-image:linear-gradient(transparent,#000 40%)}
+.grid{position:absolute;left:0;right:0;top:-46px;bottom:0;background-image:linear-gradient(rgba(143,244,255,.42) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(143,244,255,.42) 1.5px,transparent 1.5px);background-size:46px 46px;animation:gr 2.6s linear infinite}
+@keyframes gr{to{transform:translateY(46px)}}
+#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.stage::after{content:"";position:absolute;inset:0;z-index:30;pointer-events:none;background:radial-gradient(130% 95% at 50% 45%,transparent 60%,rgba(0,0,0,.5)),repeating-linear-gradient(rgba(255,255,255,.02) 0 1px,transparent 1px 3px)}
+.anchor{position:absolute;aspect-ratio:600/640;height:86%;bottom:8.5%;left:4%;z-index:3}
+.anchor::before{content:"";position:absolute;left:-25%;right:-25%;top:-6%;height:80%;z-index:-2;background:radial-gradient(closest-side,rgba(255,122,47,.2),rgba(143,244,255,.07) 60%,transparent)}
+.rings{position:absolute;left:50%;top:35%;width:96%;transform:translate(-50%,-50%);z-index:-1;overflow:visible}
+.rings .r1{animation:spin 50s linear infinite}
+.rings .r2{animation:spin 32s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+#kai{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.panel{position:absolute;left:50%;right:3.5%;top:11%;z-index:5;transition:opacity .24s,transform .24s}
+.panel.out{opacity:0;transform:translateY(10px)}
+.pin{position:relative;padding:clamp(14px,2cqw,26px);border-radius:16px;background:linear-gradient(160deg,rgba(10,48,60,.94),rgba(4,24,31,.97));box-shadow:inset 0 0 0 1px rgba(143,244,255,.3),0 0 40px rgba(143,244,255,.08)}
+.pin::before{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(var(--ice),var(--ice)) 0 0/22px 2px no-repeat,linear-gradient(var(--ice),var(--ice)) 0 0/2px 22px no-repeat,linear-gradient(var(--ice),var(--ice)) 100% 100%/22px 2px no-repeat,linear-gradient(var(--ice),var(--ice)) 100% 100%/2px 22px no-repeat}
+.panel.in .pin{animation:wipe .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.panel.in .pin::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--ice);box-shadow:0 0 14px var(--ice);opacity:0;animation:scan .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes scan{from{top:0;opacity:1}to{top:100%;opacity:0}}
+.ptop{display:flex;align-items:center;gap:clamp(10px,1.5cqw,18px)}
+.num{font:800 clamp(54px,8.4cqw,110px)/.8 var(--disp);color:var(--sun);letter-spacing:-.03em;text-shadow:0 0 26px rgba(255,122,47,.45)}
+.pic{width:clamp(38px,5cqw,62px);height:clamp(38px,5cqw,62px);color:var(--ice);flex:none}
+.pmeta{display:grid;gap:2px}
+.kick{margin:0;font:600 clamp(14px,1.45cqw,18px)/1.25 var(--text);color:var(--ice)}
+.pdate{margin:0;font-size:clamp(13px,1.15cqw,15px);line-height:1.3;color:var(--mute)}
+.ptitle{margin-top:clamp(8px,1.2cqw,16px);font-size:clamp(21px,2.85cqw,38px);font-weight:700}
+.ptitle.big{font-size:clamp(25px,3.6cqw,48px);font-weight:800}
+.pdek{margin:clamp(6px,1cqw,12px) 0 0;color:var(--mute);font-size:clamp(14px,1.45cqw,18px);line-height:1.45}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4cqw,18px);margin-top:clamp(10px,1.6cqw,20px);padding-top:clamp(10px,1.4cqw,16px);border-top:1px solid rgba(143,244,255,.2)}
+.st b{display:block;font:700 clamp(20px,2.5cqw,33px)/1 var(--disp);white-space:nowrap}
+.st span{display:block;margin-top:5px;font-size:13px;line-height:1.3;color:var(--mute)}
+.cta{margin-top:clamp(12px,1.8cqw,22px);display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px 0 16px;border:0;border-radius:999px;background:var(--sun);color:#1a0b03;font-weight:600;cursor:pointer;box-shadow:0 0 0 4px rgba(255,122,47,.18)}
+.cta svg{width:20px;height:20px}
+.cta:hover{background:var(--sun2)}
+.recap{margin:clamp(8px,1.2cqw,14px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 18px;font-size:clamp(13px,1.2cqw,15px);line-height:1.35}
+.recap{grid-auto-flow:column}
+.recap li{display:flex;align-items:center;gap:8px}
+.recap svg{width:1.35em;height:1.35em;flex:none;color:var(--ice)}
+.bar{position:absolute;left:0;right:0;top:0;height:8%;min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 2.5%;z-index:7;background:linear-gradient(rgba(2,12,16,.8),rgba(2,12,16,0));font:600 clamp(13px,1.25cqw,16px)/1 var(--disp)}
+.logo{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo svg{width:1.6em;height:1.6em}
+.bar .right{display:flex;align-items:center;gap:12px;color:var(--mute);white-space:nowrap}
+.air{display:flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.08)}
+.air i{width:8px;height:8px;border-radius:50%;background:#5d747a}
+.on-air .air{background:rgba(232,37,26,.2);color:#ffe1dc}
+.on-air .air i{background:#ff3b2f;box-shadow:0 0 10px #ff3b2f;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.strap{position:absolute;left:26.7%;bottom:12.5%;translate:-50% 0;z-index:6;display:flex;white-space:nowrap;border-radius:8px;overflow:hidden;transition:opacity .35s,transform .35s;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#deskTag{transition:opacity .35s}
+.namecard #deskTag{opacity:0}
+.strap b{background:var(--sun);color:#1a0b03;padding:5px 13px;font:700 clamp(15px,1.7cqw,22px)/1.25 var(--disp)}
+.strap span{background:rgba(2,14,18,.92);padding:5px 13px;font:500 clamp(14px,1.45cqw,19px)/1.25 var(--disp);color:var(--ice)}
+.strap.off{opacity:0;transform:translateY(8px)}
+.third{position:absolute;left:50%;right:3.5%;bottom:10.5%;z-index:6}
+.cap{margin:0;min-height:calc(2.7em + 18px);padding:9px 15px;border-radius:12px;background:rgba(2,14,18,.86);box-shadow:inset 0 0 0 1px rgba(143,244,255,.12);font-size:clamp(15px,1.65cqw,22px);line-height:1.35;color:rgba(234,244,246,.6)}
+.cap span{transition:color .12s}
+.cap .said{color:var(--ink)}
+.cap .on{color:var(--sun2)}
+.cap.idle{color:var(--mute);font-size:clamp(14px,1.4cqw,18px)}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:8%;min-height:32px;display:flex;z-index:7;background:rgba(2,12,16,.94);border-top:1px solid rgba(143,244,255,.22);font:600 clamp(13px,1.3cqw,17px)/1 var(--disp)}
+.tlabel{flex:none;display:flex;align-items:center;padding:0 14px;background:var(--sun);color:#1a0b03;font-weight:700;white-space:nowrap}
+.tview{flex:1;overflow:hidden;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.ttrack{flex:none;display:flex;white-space:nowrap;animation:tick 80s linear infinite}
+.ttrack span{flex:none;display:inline-flex;align-items:center;padding-left:18px}
+.ttrack span::after{content:"";width:7px;height:7px;margin-left:18px;background:var(--ice);opacity:.7;transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@container (max-width:599px){
+.stage{aspect-ratio:3/5;border-radius:14px;--hz:43%}
+#deskTag{display:none}
+.pdek{font-size:14px}
+.cta{margin-top:12px}
+.city{height:19%}
+.anchor{height:52%;top:7%;bottom:auto;left:50%;transform:translateX(-50%)}
+.panel{left:3.5%;right:3.5%;top:auto;bottom:calc(6.5% + 78px)}
+.third{left:3.5%;right:3.5%;bottom:calc(6.5% + 8px)}
+.strap{display:none}
+.bar,.ticker{height:6.5%}
+.num{font-size:15cqw}
+.pic{width:11cqw;height:11cqw}
+.ptitle{font-size:6.2cqw}
+.ptitle.big{font-size:6.8cqw}
+.st b{font-size:5.8cqw}
+.cap{font-size:15px}
+.recap{font-size:13px;gap:2px 12px}
+}
+</style>
+<section class="feed band" id="feed"><div class="wrap">
+<div class="stage" id="stage">
+  <div class="sky"></div>
+  <svg class="city" id="city" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><pattern id="win" width="12" height="14" patternUnits="userSpaceOnUse"><rect x="3" y="4" width="4" height="5" fill="#8ff4ff" opacity=".42"/></pattern><pattern id="win2" width="16" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="5" height="6" fill="#ffb36b" opacity=".38"/><rect x="11" y="11" width="3" height="4" fill="#8ff4ff" opacity=".3"/></pattern></defs></svg>
+  <div class="floor" aria-hidden="true"><div class="grid"></div></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <div class="anchor">
+    <svg class="rings" viewBox="-100 -100 200 200" aria-hidden="true">
+      <circle r="97" fill="none" stroke="rgba(143,244,255,.14)" stroke-width=".6"/>
+      <g class="r1"><circle r="90" fill="none" stroke="rgba(143,244,255,.55)" stroke-width="1.1" stroke-dasharray="1.5 5.5"/></g>
+      <g class="r2"><circle r="80" fill="none" stroke="rgba(255,122,47,.6)" stroke-width="1.3" stroke-dasharray="70 22 10 22"/></g>
+      <circle r="72" fill="none" stroke="rgba(143,244,255,.2)" stroke-width=".7"/>
+      <g class="r1"><path d="M0-97v8M0 89v8M-97 0h8M89 0h8" stroke="rgba(143,244,255,.6)" stroke-width="1.2"/></g>
+    </svg>
+    <svg id="kai" viewBox="0 0 600 640" role="img" aria-label="Kai Chen, a smiling virtual news anchor with short black hair, in a black suit, black shirt and dotted black tie, seated at a glass desk">
+      <defs>
+        <radialGradient id="gSkin" cx="42%" cy="32%" r="74%"><stop offset="0" stop-color="#f2d3b5"/><stop offset=".55" stop-color="#dfb08e"/><stop offset="1" stop-color="#bc8564"/></radialGradient>
+        <linearGradient id="gNeck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a86b4e"/><stop offset=".5" stop-color="#d29977"/><stop offset="1" stop-color="#d9a17e"/></linearGradient>
+        <linearGradient id="gHair" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#2a2e37"/><stop offset=".5" stop-color="#131418"/><stop offset="1" stop-color="#0a0b0e"/></linearGradient>
+        <linearGradient id="gSuit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#292c33"/><stop offset="1" stop-color="#101114"/></linearGradient>
+        <linearGradient id="gLapel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#30333b"/><stop offset="1" stop-color="#15161b"/></linearGradient>
+        <linearGradient id="gShirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1f24"/><stop offset="1" stop-color="#0c0d10"/></linearGradient>
+        <linearGradient id="gTieShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+        <pattern id="pDots" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#18191e"/><circle cx="2.5" cy="2.5" r=".85" fill="#e4e8ec" opacity=".75"/></pattern>
+        <radialGradient id="gBack" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8ff4ff" stop-opacity=".2"/><stop offset="1" stop-color="#8ff4ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gDeskTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7482"/><stop offset="1" stop-color="#0e3541"/></linearGradient>
+        <linearGradient id="gDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3b47"/><stop offset=".3" stop-color="#082a33"/><stop offset="1" stop-color="#03141a"/></linearGradient>
+        <radialGradient id="gCheek" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e48f78" stop-opacity=".1"/><stop offset="1" stop-color="#e48f78" stop-opacity="0"/></radialGradient>
+        <clipPath id="cEyeL"><path d="M284 238C277 230 259 228 244 236C252 240 271 242 284 238Z"/></clipPath>
+        <clipPath id="cEyeR"><path d="M332 237C337 230 352 228 365 234C358 239 343 241 332 237Z"/></clipPath>
+        <clipPath id="cMouth"><path id="mClip" d="M290 304h48v4h-48z"/></clipPath>
+      </defs>
+      <ellipse cx="300" cy="500" rx="270" ry="130" fill="url(#gBack)"/>
+      <g id="torso">
+        <path d="M260 304H354L358 394C340 406 276 406 256 394Z" fill="url(#gNeck)"/>
+        <path d="M100 640C99 580 99 530 100 500C101 472 108 456 126 446C150 429 196 417 230 404C248 397 258 391 266 383L300 462L334 383C342 391 352 397 370 404C404 417 450 429 474 446C492 456 499 472 500 500C501 530 501 580 500 640Z" fill="url(#gSuit)"/>
+        <path d="M126 446C152 428 196 416 232 403" fill="none" stroke="rgba(143,244,255,.62)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M474 446C448 428 404 416 370 404" fill="none" stroke="rgba(255,179,107,.42)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M262 380H338L316 500L300 514L284 500Z" fill="url(#gShirt)"/>
+        <path d="M289 393H311L307 414H293Z" fill="url(#pDots)"/>
+        <path d="M289 393H311L307 414H293Z" fill="url(#gTieShade)"/>
+        <path d="M293 414H307L319 498L300 528L281 498Z" fill="url(#pDots)"/>
+        <path d="M293 414H307L319 498L300 528L281 498Z" fill="url(#gTieShade)"/>
+        <path d="M262 375L291 402L279 418L251 386Z" fill="#1f2025" stroke="rgba(255,255,255,.24)"/>
+        <path d="M338 375L309 402L321 418L349 386Z" fill="#1f2025" stroke="rgba(255,255,255,.16)"/>
+        <path d="M264 384L224 432L243 439L220 462L300 542L300 500Z" fill="url(#gLapel)" stroke="rgba(255,255,255,.17)"/>
+        <path d="M336 384L376 432L357 439L380 462L300 542L300 500Z" fill="url(#gLapel)" stroke="rgba(255,255,255,.1)"/>
+        <rect x="241" y="452" width="9" height="15" rx="4.5" fill="#08090b" stroke="#3a3f47"/>
+      </g>
+      <g id="head">
+        <path d="M200 250C190 190 204 124 254 98C304 74 370 84 398 128C410 156 404 196 394 216L384 246L218 258Z" fill="#0e0f13"/>
+        <path d="M224 230C206 220 194 240 197 263C200 284 212 298 226 292L231 248Z" fill="#d39b78"/>
+        <path d="M217 246C209 252 208 268 214 280" fill="none" stroke="#b07454" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M221 256C216 260 216 270 220 276" fill="none" stroke="#c48867" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="205" cy="262" r="5" fill="#15171b" stroke="rgba(143,244,255,.55)" stroke-width="1.2"/>
+        <circle cx="205" cy="262" r="1.9" style="fill:var(--ice)"/>
+        <path d="M302 110C356 110 388 142 388 198C389 238 383 266 372 294C360 324 342 346 322 357C312 362 300 362 290 358C264 348 242 324 231 294C220 266 214 238 214 198C214 142 248 110 302 110Z" fill="url(#gSkin)"/>
+        <path d="M231 294C242 324 264 348 290 358C300 362 312 362 322 357C342 346 360 324 372 294C362 316 342 336 306 339C270 337 244 316 231 294Z" fill="rgba(140,72,48,.14)"/>
+        <path d="M388 198C389 238 383 266 372 294C360 324 342 346 322 357C348 338 364 306 368 268C371 240 371 216 366 194Z" fill="rgba(120,60,40,.13)"/>
+        <path d="M214 198C214 142 248 110 302 110C264 120 238 150 232 200C229 240 234 272 246 302C234 286 222 266 218 242Z" fill="rgba(143,244,255,.05)"/>
+        <ellipse cx="258" cy="268" rx="13" ry="6" fill="rgba(255,238,222,.12)"/>
+        <ellipse cx="263" cy="230" rx="22" ry="7" fill="rgba(150,85,60,.15)"/>
+        <ellipse cx="349" cy="229" rx="18" ry="6" fill="rgba(150,85,60,.15)"/>
+        <g>
+          <path d="M284 238C277 230 259 228 244 236C252 240 271 242 284 238Z" fill="#f4efea"/>
+          <g clip-path="url(#cEyeL)">
+            <g class="iris"><circle cx="263" cy="236.5" r="7.6" fill="#38211a"/><circle cx="263" cy="236.5" r="7" fill="none" stroke="#1c100a" stroke-width="1.3"/><circle cx="263" cy="236.5" r="3.3" fill="#0b0604"/><circle cx="265.5" cy="234" r="1.6" fill="#fff"/></g>
+            <g class="lid"><path d="M238 194H290V230C278 224 256 224 240 233Z" fill="#d8a07e"/><path d="M290 230C278 224 256 224 240 233" fill="none" stroke="#1b120e" stroke-width="2.4"/></g>
+          </g>
+          <path d="M285 238C278 229 259 227 242 235" fill="none" stroke="#1b120e" stroke-width="2.9" stroke-linecap="round"/>
+          <path d="M247 239C256 243 272 244 282 240" fill="none" stroke="rgba(110,55,35,.42)" stroke-width="1.2"/>
+          <path d="M250 246C260 250 272 250 280 246" fill="none" stroke="rgba(150,85,60,.24)" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+        <g>
+          <path d="M332 237C337 230 352 228 365 234C358 239 343 241 332 237Z" fill="#f4efea"/>
+          <g clip-path="url(#cEyeR)">
+            <g class="iris"><circle cx="349" cy="235.5" r="7" fill="#38211a"/><circle cx="349" cy="235.5" r="6.4" fill="none" stroke="#1c100a" stroke-width="1.2"/><circle cx="349" cy="235.5" r="3.1" fill="#0b0604"/><circle cx="351.3" cy="233.1" r="1.5" fill="#fff"/></g>
+            <g class="lid"><path d="M326 194H372V232C358 224 342 224 328 231Z" fill="#dba481"/><path d="M372 232C358 224 342 224 328 231" fill="none" stroke="#1b120e" stroke-width="2.3"/></g>
+          </g>
+          <path d="M331 237C337 229 352 227 367 233" fill="none" stroke="#1b120e" stroke-width="2.7" stroke-linecap="round"/>
+          <path d="M335 239C343 242 356 242 363 237" fill="none" stroke="rgba(110,55,35,.42)" stroke-width="1.1"/>
+          <path d="M338 245C346 248 356 248 361 244" fill="none" stroke="rgba(150,85,60,.24)" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+        <path id="browL" d="M236 219C246 210 266 207 288 210L287 217C268 213 250 215 238 225Z" fill="#1b1512"/>
+        <path id="browR" d="M376 216C368 209 352 207 330 209L331 216C348 213 362 214 374 221Z" fill="#1b1512"/>
+        <path d="M300 242C298 256 297 268 298 280" fill="none" stroke="rgba(150,82,56,.3)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M318 248C322 260 326 272 329 284" fill="none" stroke="rgba(150,82,56,.16)" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="317" cy="279" rx="6" ry="4" fill="rgba(255,238,222,.4)"/>
+        <path d="M295 286C298 293 306 296 314 295C320 296 327 294 331 288" fill="none" stroke="#a9654b" stroke-width="2" stroke-linecap="round"/>
+        <path d="M302 289C305 292 309 293 312 292M322 292C325 292 327 291 328 289" fill="none" stroke="#7a4130" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M294 291C282 299 274 310 276 323" fill="none" stroke="rgba(150,82,56,.17)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M330 291C343 298 350 309 348 321" fill="none" stroke="rgba(150,82,56,.14)" stroke-width="1.8" stroke-linecap="round"/>
+        <ellipse cx="314" cy="345" rx="13" ry="4.5" fill="rgba(255,228,206,.14)"/>
+        <g>
+          <path id="mIn" fill="#3a1410" d="M290 309h48v4h-48z"/>
+          <g clip-path="url(#cMouth)"><rect id="mTeeth" x="268" y="305" width="92" height="6" fill="#f5f1ea"/><ellipse id="mTongue" cx="314" cy="317" rx="12" ry="4" fill="#b4544b"/></g>
+          <path id="mUp" fill="#a95c4b" d=""/>
+          <path id="mLo" fill="#c07766" d=""/>
+          <path id="mHi" fill="rgba(255,225,210,.35)" d=""/>
+        </g>
+        <path d="M230 232C228 214 232 196 242 182C254 166 276 158 300 157C322 156 346 160 364 170C374 178 382 192 386 210L388 224C394 206 400 184 402 164C404 144 398 126 388 112Q384 98 372 96Q372 84 356 86Q352 72 334 76Q328 64 310 70Q300 62 288 72Q272 70 264 82Q248 84 240 98C226 112 216 134 212 160C209 182 210 204 214 226L222 236Z" fill="url(#gHair)"/>
+        <path d="M302 72C312 62 324 58 336 58M334 78C344 70 356 68 366 70" fill="none" stroke="#15171c" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M250 176C262 148 286 124 318 108M276 162C292 136 318 118 350 110M306 158C324 136 350 122 380 120M338 162C354 146 374 138 394 140M236 196C240 170 252 146 272 128" fill="none" stroke="#373d48" stroke-width="2.1" stroke-linecap="round" opacity=".85"/>
+        <path d="M262 165C274 170 288 173 298 168C292 161 280 157 268 158Z" fill="#121317"/>
+        <path d="M262 100C294 84 334 84 362 98" fill="none" stroke="rgba(205,222,236,.18)" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <path d="M40 534Q300 500 560 534L582 560Q300 526 18 560Z" fill="url(#gDeskTop)"/>
+      <path d="M40 534Q300 500 560 534" fill="none" stroke="rgba(143,244,255,.35)" stroke-width="1.5"/>
+      <g id="upperArms">
+        <path d="M128 444C104 462 96 492 98 520C100 540 118 554 142 554C160 554 172 544 174 530C176 512 180 476 190 456C170 446 150 442 128 444Z" fill="url(#gSuit)"/>
+        <path d="M472 444C496 462 504 492 502 520C500 540 482 554 458 554C440 554 428 544 426 530C424 512 420 476 410 456C430 446 450 442 472 444Z" fill="url(#gSuit)"/>
+        <path d="M190 456C180 476 176 512 174 530M410 456C420 476 424 512 426 530" fill="none" stroke="rgba(0,0,0,.5)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M128 444C150 442 170 446 190 456M472 444C450 442 430 446 410 456" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M128 444C104 462 96 492 98 520C100 536 110 548 124 552" fill="none" stroke="rgba(143,244,255,.55)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M472 444C496 462 504 492 502 520C500 536 490 548 476 552" fill="none" stroke="rgba(255,179,107,.38)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M118 476C114 492 113 506 116 518M482 476C486 492 487 506 484 518" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g id="armL">
+        <path d="M150 512C196 512 236 519 270 523L272 543C236 546 196 552 146 552C126 552 116 540 118 530C120 518 132 512 150 512Z" fill="url(#gSuit)"/>
+        <path d="M150 512C196 512 236 519 270 523" fill="none" stroke="rgba(143,244,255,.28)" stroke-width="1.5"/>
+        <path d="M146 518C138 526 136 538 140 548" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M262 522L272 523L274 543L264 543Z" fill="#222429" stroke="rgba(255,255,255,.18)"/>
+        <path d="M272 520C286 516 302 518 308 525C312 531 307 539 297 541C285 543 274 542 270 539Z" fill="#d9a07e"/>
+      </g>
+      <g id="armR">
+        <path d="M450 512C404 512 364 519 330 523L328 543C364 546 404 552 454 552C474 552 484 540 482 530C480 518 468 512 450 512Z" fill="url(#gSuit)"/>
+        <path d="M450 512C404 512 364 519 330 523" fill="none" stroke="rgba(255,179,107,.24)" stroke-width="1.5"/>
+        <path d="M454 518C462 526 464 538 460 548" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M338 522L328 523L326 543L336 543Z" fill="#222429" stroke="rgba(255,255,255,.18)"/>
+        <path d="M328 520C314 516 298 518 292 525C288 531 293 539 303 541C315 543 326 542 330 539Z" fill="#e2aa87"/>
+        <path d="M300 527L312 529M298 532L311 534" fill="none" stroke="rgba(140,72,48,.35)" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+      <path d="M18 560Q300 526 582 560L574 640H26Z" fill="url(#gDesk)"/>
+      <path d="M18 560Q300 526 582 560" fill="none" stroke="rgba(143,244,255,.25)" stroke-width="9"/>
+      <path d="M18 560Q300 526 582 560" fill="none" style="stroke:var(--ice)" stroke-width="2.5"/>
+      <g id="deskTag"><text x="300" y="592" text-anchor="middle" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="27" fill="#eaf4f6">Symposium 2026</text>
+      <path d="M200 604H400" style="stroke:var(--sun)" stroke-width="3" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+
+  <div class="panel" id="panel"><div class="pin intro"><p class="kick">Orlando, Nov. 10 to 12</p><h2 class="ptitle big">Sitecore Symposium 2026, recapped</h2><p class="pdek">MarketingIQ, new Scrunch tools and a show built around AI discovery, presented by virtual anchor Kai Chen.</p></div></div>
+
+  <div class="bar">
+    <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="rgba(143,244,255,.3)" stroke-width="3"/><path d="M16 4a12 12 0 1 1-12 12" fill="none" style="stroke:var(--sun)" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="16" r="4.5" style="fill:var(--ice)"/></svg>Symposium Recap</div>
+    <div class="right"><span class="air"><i></i><span id="airTxt">Standby</span></span><span id="clock"></span></div>
+  </div>
+  <div class="strap" id="strap"><b>Kai Chen</b><span>Virtual anchor</span></div>
+  <div class="third"><p class="cap idle" id="cap">Press play and Kai will walk you through Sitecore Symposium 2026.</p></div>
+  <div class="ticker" aria-label="Headline ticker"><span class="tlabel">In brief</span><div class="tview"><div class="ttrack" id="ttrack"></div></div></div>
+</div>
+
+<style>
+.controls{display:grid;gap:10px;margin-top:14px}
+.crow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ib{width:46px;height:46px;flex:none;border-radius:50%;border:0;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--edge);display:grid;place-items:center;cursor:pointer}
+.ib:hover{background:#0b3440}
+.ib svg{width:20px;height:20px}
+.play{min-height:46px;padding:0 22px 0 16px;border-radius:999px;border:0;background:var(--sun);color:#1a0b03;font-weight:600;display:inline-flex;align-items:center;gap:10px;cursor:pointer;white-space:nowrap}
+.play:hover{background:var(--sun2)}
+.play svg{width:20px;height:20px}
+.prog{flex:1 1 330px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.prog button{height:44px;padding:0;border:0;border-radius:8px;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--edge);font:700 15px/1 var(--disp);color:var(--mute);cursor:pointer;display:grid;place-items:center}
+.prog button svg{width:18px;height:18px}
+.prog button[aria-current=true] svg{--sun:#1a0b03}
+.prog button.done{background:#0b3440;color:var(--ink)}
+.prog button[aria-current=true]{background:var(--sun);color:#1a0b03;box-shadow:none}
+.opts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+.tg{display:inline-flex;align-items:center;gap:9px;min-height:44px;cursor:pointer}
+.tg input{appearance:none;-webkit-appearance:none;width:44px;height:26px;margin:0;border-radius:999px;background:#18404b;position:relative;cursor:pointer;transition:background .2s}
+.tg input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--ink);transition:transform .2s}
+.tg input:checked{background:var(--sun)}
+.tg input:checked::after{transform:translateX(18px)}
+.tg input:disabled{opacity:.4}
+.sel{display:inline-flex;align-items:center;gap:9px;min-height:44px}
+.sel select{font-size:16px;min-height:42px;max-width:min(250px,62vw);padding:0 10px;border-radius:10px;border:1px solid rgba(143,244,255,.25);background:var(--bg2)}
+.status{margin:0;color:var(--mute);font-size:14px;line-height:1.45}
+.tip{margin:0;max-width:75ch;color:var(--ice);font-size:14px;line-height:1.45}
+.tip[hidden]{display:none}
+</style>
+<div class="controls">
+  <div class="crow">
+    <button class="ib" id="bPrev" type="button" aria-label="Previous segment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M19 6.2v11.6a1 1 0 0 1-1.5.86L9.3 12.86a1 1 0 0 1 0-1.72l8.2-5.8A1 1 0 0 1 19 6.2z" fill="currentColor"/></svg></button>
+    <button class="play" id="bPlay" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg><span>Play the recap</span></button>
+    <button class="ib" id="bStop" type="button" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor"/></svg></button>
+    <button class="ib" id="bNext" type="button" aria-label="Next segment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M5 6.2v11.6a1 1 0 0 0 1.5.86l8.2-5.8a1 1 0 0 0 0-1.72l-8.2-5.8A1 1 0 0 0 5 6.2z" fill="currentColor"/></svg></button>
+    <div class="prog" id="prog" aria-label="Segments"></div>
+  </div>
+  <div class="opts">
+    <label class="tg"><input type="checkbox" id="optVoice" checked><span>Speak aloud</span></label>
+    <label class="tg"><input type="checkbox" id="optFx" checked><span>Sound effects</span></label>
+    <label class="sel" for="selVoice">Voice <select id="selVoice"><option value="">Default voice</option></select></label>
+    <label class="sel" for="selRate">Speed <select id="selRate"><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select></label>
+  </div>
+  <p class="status" id="status" role="status">Getting Kai's voice ready.</p>
+  <p class="tip" id="tip" hidden></p>
+</div>
+</div></section>
+
+<style>
+.rundown{padding-top:40px;padding-bottom:40px}
+.rhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 28px;margin-bottom:18px}
+.rhead h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.rhead p{margin:0;max-width:62ch;color:var(--mute);font-size:15px;line-height:1.5}
+.rlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ri{border-radius:14px;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--edge);transition:box-shadow .2s,background .2s}
+.ri.cur{background:#0a2b34;box-shadow:inset 0 0 0 2px var(--sun)}
+.rb{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:16px;row-gap:3px;width:100%;padding:16px 18px 8px;border:0;background:none;text-align:left;cursor:pointer;border-radius:14px}
+.rb:hover .rt{color:var(--sun2)}
+.rn{grid-row:span 3;font:800 50px/.9 var(--disp);color:var(--sun);text-align:right}
+svg.rn{width:44px;height:44px;justify-self:end;align-self:start;margin-top:2px;color:var(--ice)}
+.rk{font-size:13px;line-height:1.3;color:var(--ice)}
+.rt{font:700 21px/1.15 var(--disp);transition:color .15s}
+.rs{font-size:15px;line-height:1.45;color:var(--mute)}
+.src{margin:0;padding:0 18px 14px 90px;font-size:13px;line-height:1.5;color:var(--mute)}
+.src a{white-space:nowrap}
+@media (max-width:760px){.rlist{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.rb{grid-template-columns:42px minmax(0,1fr);column-gap:12px;padding:14px 14px 6px}.rn{font-size:40px}svg.rn{width:34px;height:34px}.src{padding:0 14px 12px 68px}}
+.foot{padding-bottom:44px}
+.foot .wrap{border-top:1px solid var(--edge);padding-top:16px;color:var(--mute);font-size:14px;line-height:1.5}
+.foot p{margin:0 0 6px}
+</style>
+<section class="rundown band" aria-labelledby="rd"><div class="wrap">
+  <div class="rhead"><h2 id="rd">The rundown</h2><p>Tap any segment to jump to it. Every figure comes from the sources linked under each segment.</p></div>
+  <ol class="rlist" id="rlist"></ol>
+</div></section>
+
+<footer class="foot band"><div class="wrap">
+  <p>Kai Chen is a fictional anchor drawn in code, not a real person. Where this page can use Claude's voices he speaks with one of those; elsewhere he uses the best voice your device has, and if nothing can speak, captions run on a timer.</p>
+  <p>This is an independent recap built from public reporting and Sitecore's published announcements. It is not produced, sponsored or endorsed by Sitecore.</p>
+  <p>Built with HTML, CSS and JavaScript. Edit the SEGS list at the top of the script to change the segments or the script.</p>
+</div></footer>
+
+<script>
+{
+/* ---------- Content: edit segments, script lines and sources here ---------- */
+const ANCHOR = "Kai Chen";
+const SEGS = [
+ {id:"intro", label:"Intro", strap:true, lines:[
+  "Hello, and welcome to our Sitecore Symposium 2026 recap. I'm Kai Chen.",
+  "For three days in November, marketers and technologists gathered at the Walt Disney World Dolphin Resort in Orlando, Florida, under one theme: Marketing Rewired.",
+  "The message from the main stage was clear. AI assistants are changing how buyers find brands, and marketing has to change with them.",
+  "Here's what happened."]},
+ {icon:"i-wire", short:"Marketing Rewired", kick:"The theme", date:"Nov. 10 to 12", title:"Marketing Rewired: the idea behind the show",
+  sum:"Sitecore built the week around one argument: AI assistants now shape what buyers think of a brand, so marketing has to be rebuilt around them.",
+  stats:[{n:3,l:"days in Orlando"},{t:"Year 2",l:"of the SitecoreAI platform"},{t:"Free",l:"AI audit with registration"}],
+  lines:[
+  "First, the big idea.",
+  "Sitecore called this year's show Marketing Rewired, and its call for speakers didn't mince words: “AI has blown up the old rules.”",
+  "The argument goes like this. AI assistants now shape buyers' opinions before they ever reach a brand's website, so brands need to know what those assistants say, and act on it.",
+  "It was also a checkpoint. Sitecore launched its SitecoreAI platform at last year's Symposium, at the same Orlando resort.",
+  "And everyone who registered was offered a free AI discoverability audit, powered by Scrunch. That name will come up a lot."],
+  src:[["Sessionize call for speakers","https://sessionize.com/sitecore-symposium-2026"],["Symposium site","https://symposium.sitecore.com/"],["Sitecore AI search page","https://www.sitecore.com/platform/ai-search"],["Sitecore, 2025 recap","https://www.sitecore.com/resources/insights/digital-transformation/ai-meets-human-connection-at-sitecore-symposium-2025"]]},
+ {icon:"i-agent", short:"Training day", kick:"Training day", date:"Nov. 10", title:"Day zero: a head start for agent builders",
+  sum:"An optional training day covered SitecoreAI for marketers, an Agent Builder workshop and certification exams, ahead of 30-minute breakouts.",
+  stats:[{t:"Nov. 10",l:"optional training day"},{n:3,l:"training options"},{n:30,s:" min",l:"per breakout, Q&A included"}],
+  lines:[
+  "The week opened on Tuesday, November 10th, with an optional training day: SitecoreAI for marketers, an Agent Builder workshop, and certification exams.",
+  "From there, the breakouts took over: 30-minute sessions, Q&A included, on topics from search and personalization to trust and visibility.",
+  "One example: EPAM's session on synthetic audiences for SitecoreAI."],
+  src:[["Symposium site","https://symposium.sitecore.com/"],["Sessionize call for speakers","https://sessionize.com/sitecore-symposium-2026"],["EPAM","https://www.epam.com/about/who-we-are/events/2026/meet-epam-at-sitecore-symposium-2026"]]},
+ {icon:"i-scope", short:"Scrunch backstory", kick:"The backstory", date:"June 2026", title:"Why Scrunch was everywhere",
+  sum:"This was the first Symposium since Sitecore bought AI-visibility company Scrunch in June, reportedly for about $225 million.",
+  stats:[{n:225,p:"$",s:"M",l:"reported deal price"},{n:500,s:"+",l:"Scrunch customers"},{t:"2023",l:"year Scrunch was founded"}],
+  lines:[
+  "To understand the big news, rewind to June. That's when Sitecore bought Scrunch, a young company that tracks how brands show up in AI answers.",
+  "Bloomberg reported the price at about $225 million.",
+  "Scrunch was only founded in 2023, and it already counts more than 500 customers.",
+  "Its agent experience platform serves AI agents a version of a brand's content they can parse accurately, while people still see the regular site.",
+  "In Orlando, Scrunch was everywhere: behind the free audits, feeding the week's headline product, and launching new tools of its own."],
+  src:[["CMSWire","https://cmswire.com/digital-experience/sitecore-acquires-scrunch-to-boost-ai-search-visibility/"],["Adweek","https://www.adweek.com/media/sitecore-snaps-up-geo-startup-scrunch-for-225m/"],["Sitecore","https://www.sitecore.com/company/newsroom/press-releases/2026/06/sitecore-acquires-scrunch-to-help-brands-influence-discovery--and-buying-decisions"]]},
+ {icon:"i-iq", short:"MarketingIQ", kick:"Headline announcement", date:"Nov. 11", title:"MarketingIQ: Sitecore's answer to AI search",
+  sum:"The headline launch links market signals, brand knowledge and day-to-day marketing work in SitecoreAI, turning AI-search problems into approved fixes.",
+  stats:[{t:"Nov. 11",l:"announced in Orlando"},{n:4,l:"kinds of input it draws on"},{t:"All",l:"SitecoreAI customers"}],
+  lines:[
+  "Which brings us to the headline: MarketingIQ, announced on Wednesday, November 11th.",
+  "It brings together what's happening in the market, what a brand knows about itself, and the daily work of marketing, all inside SitecoreAI.",
+  "Here's the idea. Say an AI answer leaves your brand out, or shows an old price. Scrunch catches it, MarketingIQ checks your approved product information, drafts a fix, and stages it for review.",
+  "Once a marketer signs off, it coordinates the people and AI agents who finish the job, then tracks visibility, traffic and conversions to shape the next recommendation.",
+  "It's coming to all SitecoreAI customers, and it works with other vendors' content, asset and customer systems too. Pricing and a general availability date weren't part of the announcement."],
+  src:[["Sitecore release, via Generation NT","https://www.generation-nt.com/communiques-presse/sitecore-introduces-marketingiq-to-turn-brand-intelligence-into-2084334"],["CMSWire","https://www.cmswire.com/digital-experience/sitecore-places-its-bet-on-answer-engine-visibility-with-marketingiq/"]]},
+ {icon:"i-dash", short:"Forma Lux demo", kick:"Keynote demo", date:"Nov. 11", title:"On stage: meet Forma Lux",
+  sum:"In the keynote, MarketingIQ ran a fictional furniture brand, pulling signals from Perplexity, Salesforce, Snowflake and Sitecore Analytics.",
+  stats:[{n:6,l:"signal cards on screen"},{n:18,l:"recommendations flagged"},{n:8.9,s:" pts",d:1,l:"Perplexity citation gap"}],
+  lines:[
+  "On the main stage, Sitecore showed MarketingIQ at work for a made-up furniture brand called Forma Lux.",
+  "Its dashboard tracked things like market signals, AI citation rate, in-market audiences, product sell-through and web traffic, with data from Perplexity, Salesforce, Snowflake and Sitecore Analytics.",
+  "It flagged 18 recommendations. One example: Forma Lux's citation rate on Perplexity trailed its competitors by 8.9 percentage points.",
+  "And every card carried an action button, so a marketer could act on a signal right from the dashboard."],
+  src:[["CMSWire","https://www.cmswire.com/digital-experience/sitecore-places-its-bet-on-answer-engine-visibility-with-marketingiq/"]]},
+ {icon:"i-chat", short:"Where it works", kick:"Product launch", date:"Nov. 11", title:"Where MarketingIQ works, and who stays in charge",
+  sum:"MarketingIQ can be used from ChatGPT, Claude, Microsoft Teams and Slack, and nothing it drafts goes out without human approval.",
+  stats:[{n:4,l:"everyday apps to work from"},{n:5,l:"supporting capabilities"},{t:"Human",l:"approval before anything ships"}],
+  lines:[
+  "Sitecore also made a point of meeting marketers where they already work. MarketingIQ can be reached from ChatGPT, Claude, Microsoft Teams and Slack.",
+  "Alongside it came pages built for AI agents to read, guided paths from a goal to a finished campaign, and one home for approved content that people and agents can both use.",
+  "Still on the roadmap: letting customers' own AI agents take actions on a brand's site, like requesting a demo. That part isn't available at launch.",
+  "And the guardrails are firm. Marketers review, edit and approve everything, and nothing leaves the staging area without a human involved.",
+  "IFS chief marketing officer Oliver Pilgerstorfer made the case that AI visibility data is only worth something if you act on it.",
+  "Sitecore CEO Eric Stine put it this way: “We're turning insight into action and that action into revenue.”"],
+  src:[["Sitecore release, via Agile Brand Guide","https://agilebrandguide.com/sitecore-introduces-marketingiq-to-turn-brand-intelligence-into-business-growth/"],["CMSWire","https://www.cmswire.com/digital-experience/sitecore-places-its-bet-on-answer-engine-visibility-with-marketingiq/"]]},
+ {icon:"i-click", short:"Zero-click AI", kick:"Research", date:"Nov. 12", title:"The click is disappearing",
+  sum:"Sitecore and Scrunch research found more than 40% of AI assistant sessions never touch the open web, against 21.5% for traditional search.",
+  stats:[{n:40,p:">",s:"%",l:"of AI sessions skip the open web"},{n:21.5,s:"%",d:1,l:"for traditional search"},{n:4.4,s:"×",d:1,l:"value of an AI-referred visitor"}],
+  lines:[
+  "Thursday's news came with fresh data behind all of this.",
+  "New research from Sitecore and Scrunch found that in more than 40 percent of AI assistant sessions, people never searched the open web first, and never clicked through to it afterward.",
+  "For traditional search sessions, that figure was 21.5 percent.",
+  "So for a lot of buyers, the AI's answer is the whole journey. And the visitors AI does send are worth more: Semrush data cited by CMSWire puts them at 4.4 times the value of an organic search visitor."],
+  src:[["Scrunch release, via Generation NT","https://www.generation-nt.com/communiques-presse/scrunch-launches-citation-optimization-to-help-brands-influence-the-2084410"],["Symposium site","https://symposium.sitecore.com/"],["CMSWire","https://www.cmswire.com/digital-experience/sitecore-places-its-bet-on-answer-engine-visibility-with-marketingiq/"]]},
+ {icon:"i-net", short:"Citation Optimization", kick:"Product launch", date:"Nov. 12", title:"Scrunch launches Citation Optimization",
+  sum:"A new Scrunch tool finds the third-party pages AI answers cite, ranks them by influence and drafts outreach to get the brand included.",
+  stats:[{t:"Nov. 12",l:"unveiled at Symposium"},{t:"Now",l:"available"},{n:3,l:"outreach integrations coming"}],
+  lines:[
+  "That data set up Scrunch's own launch: Citation Optimization.",
+  "AI answers often lean on outside sources, not just a brand's own website. For each prompt a brand tracks, this tool shows which third-party pages are being cited.",
+  "It ranks those pages by influence, and by how realistic it is for the brand to get included, and it shows where competitors appear instead.",
+  "It can even draft targeted pitches, using the brand's approved information.",
+  "Founder and CEO Chris Andrew pitched it as a way to make that web of sources actionable. It's available now, with integrations coming for Noble, Stacker and Getfluence."],
+  src:[["Scrunch release, via Generation NT","https://www.generation-nt.com/communiques-presse/scrunch-launches-citation-optimization-to-help-brands-influence-the-2084410"]]},
+ {icon:"i-shield", short:"Impostor sites", kick:"Brand safety", date:"Nov. 12", title:"AI answers are citing impostor websites",
+  sum:"Scrunch found 17% of Fortune 500 companies had a fake site cited in AI answers, and released Imposter Detection to flag them.",
+  stats:[{n:17,s:"%",l:"of the Fortune 500 had fakes cited"},{t:"3 in 4",l:"presented the fake as official"},{n:1,s:"M+",l:"such answers a year, est."}],
+  lines:[
+  "Scrunch also brought a warning about fake websites.",
+  "It studied answers from six AI platforms and found that 17 percent of Fortune 500 companies had an impostor website cited in them.",
+  "Worse, in three out of four answers that cited a known impostor, the AI presented the fake site as the brand's official source.",
+  "Scrunch estimates that's more than a million AI answers a year. Its new Imposter Detection tool flags suspected fakes and offers ways to get them taken down."],
+  src:[["Scrunch release, via Generation NT","https://www.generation-nt.com/communiques-presse/scrunch-launches-citation-optimization-to-help-brands-influence-the-2084410"]]},
+ {icon:"i-trophy", short:"Impact Awards", kick:"Awards", date:"Nov. 2026", title:"The Digital Impact Awards hand out 2026 honors",
+  sum:"Sitecore's customer awards picked winners in six categories from 48 finalists at 44 organizations, from Nestlé to Michigan State University.",
+  stats:[{n:48,l:"finalists"},{n:44,l:"organizations"},{n:6,l:"categories"}],
+  lines:[
+  "And Symposium wouldn't be complete without the Sitecore Digital Impact Awards.",
+  "This year, 48 finalists from 44 organizations were in the running across six categories, from Business Impact to Market Trailblazer.",
+  "The finalist list ranged from Nestlé and Bayer to Boston Consulting Group, Fujitsu and Michigan State University.",
+  "Winners were announced at Symposium, and the full field of finalists is on Sitecore's awards page."],
+  src:[["Sitecore awards page","https://www.sitecore.com/explore/customer-awards"],["Symposium site","https://symposium.sitecore.com/"]]},
+ {id:"outro", label:"End", strap:true, lines:[
+  "And that's the recap. If Orlando had one takeaway, it's that showing up in AI answers is now part of the marketing job, and Sitecore is building its platform around that idea.",
+  "If you missed the show, the program continues online with the Symposium Digital Edition on December 9th.",
+  "For the Symposium 2026 recap, I'm Kai Chen. Thanks for watching."]}
+];
+const TICKER = [
+ "MarketingIQ will be available to all SitecoreAI customers",
+ "Symposium Digital Edition streams online Dec. 9",
+ "Scrunch, a Sitecore company, now counts more than 500 customers",
+ "Perficient says it launched its new SitecoreAI website in just under 10 weeks",
+ "Sitecore named a Leader in Gartner's 2026 Magic Quadrant for Digital Experience Platforms",
+ "Sitecore also named a Leader in Gartner's 2026 Magic Quadrant for Digital Asset Management Platforms",
+ "Sitecore won all eight categories it was nominated in at the 14th CMS Critic Awards",
+ "Sovereign SitecoreAI deployments announced for Singapore, Saudi Arabia and the UAE",
+ "Scrunch is building outreach integrations with Noble, Stacker and Getfluence"
+];
+/* How the voice should pronounce tricky words (captions keep the original spelling) */
+const SAY = [[/SitecoreAI/g,"Sitecore A.I."],[/MarketingIQ/g,"Marketing I.Q."],[/ChatGPT/g,"Chat G.P.T."],[/Q&A/g,"Q and A"],[/\bIFS\b/g,"I.F.S."],[/\bEPAM\b/g,"E-pam"],[/Getfluence/g,"Get-fluence"]];
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cap1 = s => s ? s[0].toUpperCase() + s.slice(1) : s;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>';
+const PAUSE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/></svg>';
+const REPLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M4.5 4.5v5h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+const stage = $("#stage"), panel = $("#panel"), capEl = $("#cap"), strap = $("#strap"), statusEl = $("#status"), tipEl = $("#tip");
+const synth = ("speechSynthesis" in window && "SpeechSynthesisUtterance" in window) ? window.speechSynthesis : null;
+
+let seg = 0, line = 0, playing = false, finished = false, runId = 0, lineId = 0;
+let voiceOn = true, fxOn = true, rate = 1, voices = [], voice = null, voiceBroken = false, curU = null, choice = "", picked = false, ttsChecked = false;
+/* Claude voice (the page's tts capability) */
+let tts = null, claudeVoices = [], claudeAllowed = true, claudeDown = false, platformSound = false, soundOn = false, clPaused = false;
+const cl = {on: false, state: "idle", posMs: 0, lastPos: 0, est: 1, prevChars: 0, mpc: 62};
+let tA = 0, tB = 0, tC = 0, panelT = 0, talking = false;
+const talk = {speaking:false, start:0, est:1, ratio:0, bMode:false, lastB:0};
+const vq = [];
+const mt = {o:.1, w:.7}, m = {o:.1, w:.7, s:1, po:-1, pw:-1, ps:-1};
+const bab = {next:0, ph:false};
+const A = {blinkAt:0, blinkT:-1, gx:0, gy:0, tx:0, ty:0, gUntil:0, sacAt:0, brow:0, browT:0, browUntil:0, nod:0, energy:0, gestT0:-1e9};
+const cap = {text:"", words:[], chunks:[], ci:-1, wi:-1};
+const CHUNK = 78;
+
+try {
+  const s = JSON.parse(localStorage.getItem("t26") || "{}");
+  if (typeof s.voiceOn === "boolean") voiceOn = s.voiceOn;
+  if (typeof s.fxOn === "boolean") fxOn = s.fxOn;
+  if (s.rate) rate = +s.rate || 1;
+  if (typeof s.choice === "string" && s.picked) { choice = s.choice; picked = true; }
+} catch (e) {}
+function save(){ try { localStorage.setItem("t26", JSON.stringify({voiceOn, fxOn, rate, choice, picked})); } catch (e) {} }
+function setStatus(t){ statusEl.textContent = t; }
+function setTip(t){ tipEl.textContent = t || ""; tipEl.hidden = !t; }
+
+/* ---------- Mouth shapes (open, wide) ---------- */
+const V = {A:[.85,.55], E:[.45,.95], O:[.72,.12], U:[.36,0], M:[0,.5], F:[.12,.62], L:[.3,.55], S:[.16,.82], R:[.3,.35], K:[.4,.5]};
+const VOW = [V.A, V.E, V.O, V.A, V.E, V.U, V.A], CON = [V.M, V.L, V.S, V.K, V.L, V.F, V.R];
+function toVis(w){
+  const out = []; let prev = "";
+  for (let i = 0; i < w.length; i++) {
+    const c = w[i]; let k;
+    if ("aeiouy".includes(c)) { if (c === "e" && i === w.length - 1 && w.length > 2) continue; k = c === "a" ? "A" : (c === "o" ? "O" : (c === "u" ? "U" : "E")); }
+    else if ("mbp".includes(c)) k = "M";
+    else if ("fv".includes(c)) k = "F";
+    else if (c === "w" || c === "q") k = "U";
+    else if ("szcxj".includes(c)) k = "S";
+    else if (c === "r") k = "R";
+    else if ("kgh".includes(c)) k = "K";
+    else if (c === "'") continue;
+    else k = "L";
+    if (k !== prev) out.push(V[k]);
+    prev = k;
+  }
+  return out.length ? out : [V.L];
+}
+function babble(now){
+  if (now < bab.next) return;
+  bab.ph = !bab.ph;
+  const syl = (140 + Math.random() * 120) / rate;
+  if (bab.ph) { const v = VOW[(Math.random() * VOW.length) | 0]; mt.o = v[0] * (.75 + Math.random() * .3); mt.w = v[1]; bab.next = now + syl * .62; }
+  else { const v = CON[(Math.random() * CON.length) | 0]; mt.o = v[0]; mt.w = v[1]; bab.next = now + syl * .38 + (Math.random() < .07 ? 180 : 0); }
+}
+
+/* ---------- Anchor rig ---------- */
+const K = {head:$("#head"), torso:$("#torso"), upper:$("#upperArms"), armR:$("#armR"), armL:$("#armL"), irises:$$("#kai .iris"), lids:$$("#kai .lid"), browL:$("#browL"), browR:$("#browR"), mIn:$("#mIn"), mUp:$("#mUp"), mLo:$("#mLo"), mHi:$("#mHi"), mClip:$("#mClip"), mTeeth:$("#mTeeth"), mTongue:$("#mTongue")};
+const f1 = n => n.toFixed(1);
+function setMouth(o, w, s){
+  /* o = open, w = wide, s = smile. The head is turned a little to the viewer's right, so the far half of the mouth is narrower */
+  if (Math.abs(o - m.po) < .002 && Math.abs(w - m.pw) < .002 && Math.abs(s - m.ps) < .002) return;
+  m.po = o; m.pw = w; m.ps = s;
+  const cx = 314, cy = 312, base = 22 + w * 7 + s * 8, hl = base * 1.06, hr = base * .84;
+  const Cy = cy - 1.5 - s * 5.5, L = cx - hl, R = cx + hr;
+  const ti = cy - 1 - o * 3 - s * 1.2, bi = cy + 1 + o * 14 + s * 3.5;
+  const inner = `M${f1(L)} ${f1(Cy)}C${f1(cx - hl * .6)} ${f1(ti)} ${f1(cx + hr * .6)} ${f1(ti)} ${f1(R)} ${f1(Cy)}C${f1(cx + hr * .6)} ${f1(bi)} ${f1(cx - hl * .6)} ${f1(bi)} ${f1(L)} ${f1(Cy)}Z`;
+  const up = `M${f1(L)} ${f1(Cy)}C${f1(cx - hl * .6)} ${f1(ti)} ${f1(cx + hr * .6)} ${f1(ti)} ${f1(R)} ${f1(Cy)}C${f1(cx + hr * .72)} ${f1(Cy - 4)} ${f1(cx + 9)} ${f1(ti - 6.5)} ${f1(cx + 4)} ${f1(ti - 6)}Q${cx} ${f1(ti - 4.3)} ${f1(cx - 4.5)} ${f1(ti - 6)}C${f1(cx - 10)} ${f1(ti - 6.5)} ${f1(cx - hl * .72)} ${f1(Cy - 4)} ${f1(L)} ${f1(Cy)}Z`;
+  const lo = `M${f1(L)} ${f1(Cy)}C${f1(cx - hl * .6)} ${f1(bi)} ${f1(cx + hr * .6)} ${f1(bi)} ${f1(R)} ${f1(Cy)}C${f1(cx + hr * .72)} ${f1(bi + 4.5)} ${f1(cx + hr * .38)} ${f1(bi + 7)} ${cx} ${f1(bi + 7)}C${f1(cx - hl * .38)} ${f1(bi + 7)} ${f1(cx - hl * .72)} ${f1(bi + 4.5)} ${f1(L)} ${f1(Cy)}Z`;
+  const hi = `M${f1(cx - hl * .38)} ${f1(bi + 3.8)}Q${cx} ${f1(bi + 5.8)} ${f1(cx + hr * .38)} ${f1(bi + 3.8)}Q${cx} ${f1(bi + 4.8)} ${f1(cx - hl * .38)} ${f1(bi + 3.8)}Z`;
+  K.mIn.setAttribute("d", inner); K.mClip.setAttribute("d", inner); K.mUp.setAttribute("d", up); K.mLo.setAttribute("d", lo); K.mHi.setAttribute("d", hi);
+  const top = Cy * .25 + ti * .75, bot = Cy * .25 + bi * .75;
+  K.mTeeth.setAttribute("y", f1(top - 1)); K.mTeeth.setAttribute("height", f1(2 + o * 4.5 + s * 4));
+  K.mTongue.setAttribute("cy", f1(bot + 2)); K.mTongue.setAttribute("ry", f1(2 + o * 4));
+}
+function isTall(){ return stage.clientWidth < 600; }
+function react(kind){
+  const now = performance.now();
+  A.nod = 1; A.browT = 1; A.browUntil = now + 800;
+  if (kind === "story") {
+    const tall = isTall();
+    A.tx = tall ? 0 : 3.2; A.ty = tall ? 2.4 : .5; A.gUntil = now + 1150; A.sacAt = now + 1250; A.gestT0 = now;
+  }
+}
+function lineCue(text){
+  A.nod = Math.max(A.nod, .45);
+  if (/[?!]/.test(text)) { A.browT = .8; A.browUntil = performance.now() + 600; }
+}
+function animKai(now, t, dt){
+  const mo = reduced ? .3 : 1;
+  if (A.blinkT < 0 && now >= A.blinkAt) A.blinkT = now;
+  let lid = 0;
+  if (A.blinkT >= 0) {
+    const e = now - A.blinkT;
+    if (e < 170) lid = e < 70 ? e / 70 : (e < 100 ? 1 : 1 - (e - 100) / 70);
+    else { A.blinkT = -1; A.blinkAt = now + (Math.random() < .15 ? 160 : 2200 + Math.random() * 3800); }
+  }
+  const ly = f1(lid * 16);
+  for (const l of K.lids) l.setAttribute("transform", `translate(0 ${ly})`);
+  if (now > A.gUntil && now > A.sacAt) { A.tx = (Math.random() - .5) * 1.8; A.ty = (Math.random() - .5) * .9; A.sacAt = now + 900 + Math.random() * 2600; }
+  const k = Math.min(1, dt * 20);
+  A.gx += (A.tx - A.gx) * k; A.gy += (A.ty - A.gy) * k;
+  const gs = `translate(${A.gx.toFixed(2)} ${A.gy.toFixed(2)})`;
+  for (const i of K.irises) i.setAttribute("transform", gs);
+  const bt = now < A.browUntil ? A.browT : 0;
+  A.brow += (bt - A.brow) * Math.min(1, dt * 10);
+  const bs = `translate(0 ${(-A.brow * 4).toFixed(2)})`;
+  K.browL.setAttribute("transform", bs); K.browR.setAttribute("transform", bs);
+  A.nod *= Math.exp(-dt * 3.5);
+  A.energy += ((talking ? 1 : 0) - A.energy) * Math.min(1, dt * 3);
+  const br = Math.sin(t * 1.5) * mo;
+  const ang = 2.5 + (1.1 * Math.sin(t * .55) + .5 * Math.sin(t * 1.37 + 1)) * mo + A.energy * .8 * Math.sin(t * 2.1) * mo + A.nod * 1.5;
+  const hx = 1.4 * Math.sin(t * .42) * mo;
+  const hy = 2 + .8 * Math.sin(t * .9) * mo + A.nod * 5 + m.o * 1.2 - 1.1 * br;
+  K.head.setAttribute("transform", `translate(${hx.toFixed(2)} ${hy.toFixed(2)}) rotate(${ang.toFixed(2)} 308 345)`);
+  K.torso.setAttribute("transform", `translate(0 ${(-1.1 * br).toFixed(2)})`);
+  const ge = (now - A.gestT0) / 1000;
+  let g = 0;
+  if (ge >= 0 && ge < 1.9) { const ez = x => x * x * (3 - 2 * x); g = ge < .45 ? ez(ge / .45) : (ge < 1.25 ? 1 : 1 - ez((ge - 1.25) / .65)); }
+  K.upper.setAttribute("transform", `translate(0 ${(-.8 * br).toFixed(2)})`);
+  K.armR.setAttribute("transform", `translate(0 ${(-.5 * br).toFixed(2)}) rotate(${(7 * g * mo).toFixed(2)} 462 532)`);
+  K.armL.setAttribute("transform", `translate(0 ${(-.5 * br).toFixed(2)})`);
+}
+
+/* ---------- Captions ---------- */
+function setCapIdle(t){ cap.text = ""; cap.words = []; cap.chunks = []; cap.ci = -1; cap.wi = -1; capEl.classList.add("idle"); capEl.textContent = t; }
+function prepCaption(text){
+  const words = []; const re = /\S+/g; let mm;
+  while ((mm = re.exec(text))) words.push({w: mm[0], p: mm.index});
+  const chunks = []; let cur = [], len = 0;
+  words.forEach((wd, i) => {
+    const add = wd.w.length + (cur.length ? 1 : 0);
+    if (cur.length && len + add > CHUNK) { chunks.push(cur); cur = []; len = 0; }
+    len += wd.w.length + (cur.length ? 1 : 0); cur.push(i);
+    if (/[.;:!?]$/.test(wd.w) && len > CHUNK * .5 && i < words.length - 1) { chunks.push(cur); cur = []; len = 0; }
+  });
+  if (cur.length) chunks.push(cur);
+  Object.assign(cap, {text, words, chunks, ci: -1, wi: -1});
+  capEl.classList.remove("idle");
+  showChunk(0);
+}
+function showChunk(ci){
+  cap.ci = ci;
+  capEl.innerHTML = cap.chunks[ci].map(i => `<span data-i="${i}">${esc(cap.words[i].w)}</span>`).join(" ");
+}
+function capAt(ratio){
+  if (!cap.words.length) return;
+  const pos = ratio * cap.text.length;
+  let wi = 0;
+  while (wi + 1 < cap.words.length && cap.words[wi + 1].p <= pos) wi++;
+  if (ratio >= 1) wi = cap.words.length;
+  const ci = Math.max(0, cap.chunks.findIndex(c => c.includes(Math.min(wi, cap.words.length - 1))));
+  if (ci !== cap.ci) showChunk(ci);
+  if (wi !== cap.wi) {
+    cap.wi = wi;
+    for (const s of capEl.children) { const i = +s.dataset.i; s.className = i < wi ? "said" : (i === wi ? "on" : ""); }
+  }
+}
+
+/* ---------- Voices: Claude voices first, then the best voices this device has ---------- */
+const NOVELTY = new Set("albert bad bahh bells boing bubbles cellos deranged good hysterical jester organ superstar trinoids whisper wobble zarvox junior ralph kathy princess grandma grandpa eddy flo reed rocko sandy shelley".split(" "));
+const MALE = new Set("guy andrew brian christopher eric roger steffan davis tony jason david mark ryan thomas george daniel alex aaron fred tom evan nathan rishi arthur gordon oliver lee male iol iom tpd james liam noah ravi connor mitchell duncan neil tim ethan luke ken leo sam william".split(" "));
+const FEMALE = new Set("female zira aria jenny samantha victoria karen moira tessa fiona susan allison ava serena zoe nicky emma michelle ana sara jane nancy amber ashley cora elizabeth monica libby sonia natasha clara hazel heera neerja martha catherine kate salli joanna kimberly ivy kendra olivia amy emily isla noelle tpc tpf sfg iob iog".split(" "));
+function toks(v){ return v.name.toLowerCase().split(/[^a-z]+/).filter(Boolean); }
+function isNatural(v){ return /natural|neural|enhanced|premium|online/i.test(v.name); }
+function vscore(v){
+  const lang = (v.lang || "").toLowerCase().replace("_", "-");
+  if (!lang.startsWith("en")) return -999;
+  const t = toks(v);
+  let s = lang.startsWith("en-us") ? 30 : (/^en-(gb|au|ca|ie|nz)/.test(lang) ? 20 : 14);
+  if (t.some(x => MALE.has(x))) s += 30;
+  if (t.some(x => FEMALE.has(x))) s -= 45;
+  if (t.some(x => NOVELTY.has(x))) s -= 90;
+  if (isNatural(v)) s += 40; else if (/google/i.test(v.name)) s += 12;
+  if (/compact|espeak|desktop/i.test(v.name)) s -= 20;
+  return s;
+}
+function shortName(n){ return n.replace(/^Microsoft\s+/, "").replace(/\s+-\s+English.*$/, "").replace(/\s*Online \(Natural\)/, " (natural)"); }
+function claudeVoice(){ return choice.startsWith("claude:") ? choice.slice(7) : ""; }
+function claudeUsable(){ return !!(tts && claudeAllowed && claudeVoices.length); }
+function engineNow(){
+  if (!voiceOn) return "captions";
+  if (claudeVoice()) {
+    if (!claudeAllowed) return "captions";
+    if (claudeUsable() && !claudeDown) return (platformSound && !soundOn) ? "captions" : "claude";
+  }
+  return (synth && !voiceBroken) ? "browser" : "captions";
+}
+function validChoice(c){
+  if (c.startsWith("claude:")) return claudeUsable() && claudeVoices.includes(c.slice(7));
+  if (c.startsWith("dev:")) return voices.some(v => v.name === c.slice(4));
+  return false;
+}
+function defaultChoice(){
+  if (claudeUsable()) return "claude:" + claudeVoices[0];
+  return voices.length ? "dev:" + voices[0].name : "";
+}
+function loadVoices(){
+  if (!synth) return;
+  let list = [];
+  try { list = synth.getVoices() || []; } catch (e) {}
+  voices = list.map(v => ({v, s: vscore(v)})).filter(x => x.s > -500).sort((a, b) => b.s - a.s).map(x => x.v);
+  buildVoiceSelect();
+}
+function buildVoiceSelect(){
+  const sel = $("#selVoice");
+  let html = "";
+  if (claudeUsable()) html += `<optgroup label="Claude voices (most natural)">${claudeVoices.map(n => `<option value="claude:${esc(n)}">${esc(cap1(n))}</option>`).join("")}</optgroup>`;
+  if (voices.length) html += `<optgroup label="Voices on this device">${voices.slice(0, 40).map(v => `<option value="dev:${esc(v.name)}">${esc(shortName(v.name))}</option>`).join("")}</optgroup>`;
+  sel.innerHTML = html || '<option value="">Default voice</option>';
+  if (!picked || !validChoice(choice)) {
+    /* a saved Claude pick stays while the Claude voices are still loading */
+    const keep = picked && choice.startsWith("claude:") && !ttsChecked && claudeAllowed;
+    if (!keep) choice = defaultChoice();
+  }
+  if (choice.startsWith("dev:") && !voices.slice(0, 40).some(v => v.name === choice.slice(4))) {
+    const v = voices.find(x => x.name === choice.slice(4));
+    if (v) sel.insertAdjacentHTML("beforeend", `<option value="dev:${esc(v.name)}">${esc(shortName(v.name))}</option>`);
+  }
+  if (choice) sel.value = choice;
+  voice = choice.startsWith("dev:") ? (voices.find(v => v.name === choice.slice(4)) || null) : (voices[0] || null);
+  updateVoiceUI();
+}
+function platformName(){
+  const ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return "ios";
+  if (/Android/.test(ua)) return "android";
+  if (/Macintosh|Mac OS X/.test(ua)) return "mac";
+  if (/Windows/.test(ua)) return "win";
+  return "other";
+}
+const TIPS = {
+  ios: "For a more natural device voice on iPhone or iPad, open Settings, go to Accessibility, Spoken Content, Voices, English, and download a voice marked Enhanced or Premium, such as Evan or Nathan. Then reload this page.",
+  mac: "For a more natural device voice on a Mac, open System Settings, go to Accessibility, Spoken Content, and use Manage Voices next to System voice to download an Enhanced or Premium English voice. Or open this page in Microsoft Edge, which has natural voices built in.",
+  win: "For a more natural device voice on Windows, open this page in Microsoft Edge, which has natural voices built in.",
+  android: "For a more natural device voice on Android, search Settings for Text-to-speech, choose Google's engine and install a high-quality English voice. Then reload this page.",
+  other: "For a more natural voice, open this page in Microsoft Edge or Chrome on a computer."
+};
+function updateVoiceUI(){
+  const eng = engineNow();
+  $("#optVoice").checked = voiceOn;
+  $("#optVoice").disabled = !synth && !tts;
+  let s, tip = "";
+  if (!voiceOn) s = claudeAllowed ? "Speaking is off. Captions run on a timer." : "Reading aloud is turned off for this page, so the captions run on their own. You can turn it back on in the page's Permissions menu.";
+  else if (eng === "claude") s = `Kai is speaking with Claude's ${cap1(claudeVoice())} voice, the most natural one here. You can try the others under Voice.`;
+  else if (claudeVoice() && !claudeAllowed) s = "Reading aloud is turned off for this page, so the captions run on their own. You can turn it back on in the page's Permissions menu.";
+  else if (claudeVoice() && platformSound && !soundOn) s = "Turn on sound with the speaker button at the top of the page to hear Kai in a natural Claude voice.";
+  else if (eng === "browser" && voice) {
+    s = (claudeVoice() && claudeDown) ? `The Claude voice isn't available right now, so Kai is using this device's "${shortName(voice.name)}" voice. Pick a Claude voice again to retry.` : `Kai is speaking with this device's "${shortName(voice.name)}" voice.`;
+    if (!isNatural(voice)) tip = (claudeUsable() && !claudeDown ? "Choose a Claude voice under Voice for the most natural sound. " : "") + TIPS[platformName()];
+  }
+  else if (eng === "browser") { s = "Kai is speaking with this device's default voice."; tip = TIPS[platformName()]; }
+  else if (voiceBroken) s = "The device voice didn't start here, so captions are running on a timer. Switch Speak aloud off and on to retry.";
+  else s = "This viewer can't play speech, so Kai's captions will run on a timer. Open the page in Chrome or Edge on a computer to hear him.";
+  setStatus(s); setTip(tip);
+}
+
+/* ---------- Device voice (Web Speech API) ---------- */
+let speechUnlocked = false, firstLine = true;
+function unlockSpeech(){
+  /* iOS only lets speech start from a tap: speak a silent blip inside the click so later lines can play */
+  if (!synth || speechUnlocked || engineNow() !== "browser") return;
+  try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; u.rate = 2; synth.speak(u); speechUnlocked = true; } catch (e) {}
+}
+function sayify(t){ let s = t; for (const [re, rep] of SAY) s = s.replace(re, rep); return s; }
+function estDur(t){ const w = t.trim().split(/\s+/).length; const p = (t.match(/[,;:.!?]/g) || []).length; return (w * 370 + p * 160 + 250) / rate; }
+function voiceFail(){ voiceBroken = true; updateVoiceUI(); }
+function stopSpeech(){
+  lineId++; clearTimeout(tA); clearTimeout(tB); clearTimeout(tC);
+  talk.speaking = false; vq.length = 0;
+  if (synth) { try { synth.cancel(); } catch (e) {} }
+  if (tts && (cl.on || clPaused)) tts.stop().catch(() => {});
+  cl.on = false; clPaused = false;
+}
+function timed(id, est, fin){
+  if (id !== lineId) return;
+  Object.assign(talk, {speaking: true, start: performance.now(), est, bMode: false});
+  clearTimeout(tC); tC = setTimeout(fin, est);
+}
+function onWord(spoken, ci, cl2){
+  const now = performance.now();
+  talk.bMode = true; talk.lastB = now;
+  talk.ratio = Math.min(1, ci / Math.max(1, spoken.length));
+  const raw = cl2 ? spoken.substr(ci, cl2) : ((spoken.slice(ci).match(/^\S+/) || [""])[0]);
+  const digits = (raw.match(/\d/g) || []).length;
+  const w = raw.toLowerCase().replace(/[^a-z']/g, "");
+  let vis, dur;
+  if (digits) { vis = []; for (let i = 0; i < digits * 2 + 1; i++) vis.push(i % 2 ? CON[i % CON.length] : VOW[i % VOW.length]); dur = (digits * 260 + 200) / rate; }
+  else if (w) { vis = toVis(w); dur = Math.max(170, w.length * 60) / rate; }
+  else return;
+  const step = dur * .82 / vis.length;
+  vq.length = 0;
+  vis.forEach((v, i) => vq.push({at: now + i * step, o: v[0], w: v[1]}));
+  vq.push({at: now + dur * .88, o: .06, w: .5});
+}
+function speakLine(text, done){
+  const id = ++lineId;
+  prepCaption(text);
+  const est = estDur(text);
+  Object.assign(talk, {start: performance.now(), est, ratio: 0, bMode: false, lastB: 0});
+  vq.length = 0;
+  lineCue(text);
+  const fin = () => { if (id !== lineId) return; clearTimeout(tA); clearTimeout(tB); clearTimeout(tC); talk.speaking = false; capAt(1); done(); };
+  if (engineNow() === "browser") {
+    const spoken = sayify(text);
+    const u = new SpeechSynthesisUtterance(spoken);
+    curU = u;
+    if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = "en-US";
+    u.rate = rate; u.pitch = 1; u.volume = 1;
+    let began = false;
+    u.onstart = () => { if (id !== lineId) return; began = true; talk.speaking = true; talk.start = performance.now(); };
+    u.onboundary = e => { if (id !== lineId) return; if (e.name && e.name !== "word") return; if (!began) { began = true; talk.speaking = true; } onWord(spoken, e.charIndex || 0, e.charLength || 0); };
+    u.onend = fin;
+    u.onerror = e => { if (id !== lineId) return; if (e.error === "interrupted" || e.error === "canceled") return; clearTimeout(tA); clearTimeout(tB); voiceFail(); timed(id, est, fin); };
+    try { synth.speak(u); } catch (e) { voiceFail(); timed(id, est, fin); return; }
+    tA = setTimeout(() => {
+      if (id !== lineId || began) return;
+      u.onend = null; u.onerror = null;
+      try { synth.cancel(); } catch (e) {}
+      voiceFail(); timed(id, est, fin);
+    }, firstLine ? 6500 : 4000);
+    firstLine = false;
+    tB = setTimeout(() => { if (id !== lineId) return; u.onend = null; u.onerror = null; try { synth.cancel(); } catch (e) {} fin(); }, est * 2.6 + 6000);
+  } else {
+    timed(id, est, fin);
+  }
+}
+
+/* ---------- Claude voice (tts capability): one reading per segment, captions follow each line ---------- */
+function setupTts(t){
+  if (!t) { ttsChecked = true; $("#sndSlot").classList.add("gone"); buildVoiceSelect(); return; }
+  tts = t;
+  t.onState(e => {
+    cl.state = e.state;
+    if (e.state === "idle" && e.reason === "not_granted") refuseClaude();
+  });
+  t.onLine(e => {
+    if (!e.id) return;
+    const [si, li] = e.id.split(":").map(Number);
+    if (si !== seg || !SEGS[si] || !SEGS[si].lines[li]) return;
+    if (cl.prevChars > 20 && cl.posMs > 600) cl.mpc = cl.mpc * .7 + (cl.posMs / cl.prevChars) * .3;
+    const text = SEGS[si].lines[li];
+    line = li; cl.posMs = 0; cl.lastPos = performance.now(); cl.prevChars = text.length; cl.est = text.length * cl.mpc;
+    prepCaption(text); lineCue(text);
+  });
+  t.onPosition(e => { cl.posMs = e.ms; cl.lastPos = performance.now(); });
+  if (t.setRate) t.setRate(rate).catch(() => {});
+  t.voices().then(v => { if (Array.isArray(v) && v.length) claudeVoices = v.slice(); }).catch(() => {}).then(() => {
+    if (!claudeVoices.length) claudeVoices = ["buttery", "airy", "glassy", "rounded"];
+    ttsChecked = true;
+    buildVoiceSelect();
+  });
+  if (t.soundButton) {
+    t.soundButton($("#sndSlot"), {tone: "dark"}).then(own => {
+      platformSound = !!own;
+      $("#sndSlot").classList.toggle("gone", !platformSound);
+      if (platformSound && t.onSound) t.onSound(e => {
+        const was = soundOn; soundOn = !!e.on;
+        updateVoiceUI();
+        if (soundOn && !was && playing && claudeVoice()) restartLine();
+      });
+      updateVoiceUI();
+    }).catch(() => { $("#sndSlot").classList.add("gone"); });
+  } else $("#sndSlot").classList.add("gone");
+}
+function claudeSegment(i, from, id){
+  const S = SEGS[i];
+  const lines = S.lines.slice(from).map((text, k) => ({text: sayify(text), id: `${i}:${from + k}`}));
+  cl.on = true; cl.posMs = 0; cl.lastPos = 0; cl.prevChars = 0;
+  prepCaption(S.lines[from]); cl.est = S.lines[from].length * cl.mpc;
+  tts.speak(lines, {voice: claudeVoice(), rate, language: "en"}).then(() => {
+    if (id !== runId) return;
+    cl.on = false; capAt(1); line = S.lines.length; run();
+  }).catch(err => {
+    if (id !== runId) return;
+    cl.on = false; ttsFail(err);
+  });
+}
+function refuseClaude(){
+  /* The viewer turned reading aloud off for this page: show captions only and never swap in another voice on our own */
+  claudeAllowed = false; voiceOn = false;
+  buildVoiceSelect();
+}
+function ttsFail(err){
+  const code = (err && err.code) || "upstream_error", reason = err && err.reason;
+  if (code === "stopped" && (reason === "replaced" || reason === "stopped")) return;
+  if (code === "not_granted") { refuseClaude(); if (playing) { runId++; run(); } return; }
+  if (code === "rate_limited" || code === "unavailable" || code === "upstream_error" || code === "invalid_argument") {
+    claudeDown = true; updateVoiceUI();
+    if (playing) { runId++; run(); }
+    return;
+  }
+  playing = false; clPaused = false; runId++; onAir(false); updBtn();
+  setStatus(reason === "time_limit" ? "The pause ran too long, so the reading ended. Press play to pick up from this line." : (code === "busy" ? "Kai paused while the microphone is in use. Press play to continue." : "Kai stopped. Press play to continue from this line."));
+}
+
+/* ---------- Sound effects ---------- */
+let ac = null;
+function unlockAudio(){
+  if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { ac = null; } }
+  if (ac && ac.state === "suspended") ac.resume().catch(() => {});
+}
+function tone(f, t0, dur, type, gain){
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(gain, t0 + .02); g.gain.exponentialRampToValueAtTime(.0001, t0 + dur);
+  o.connect(g); g.connect(ac.destination); o.start(t0); o.stop(t0 + dur + .05);
+}
+function sting(){
+  if (!fxOn || !ac) return;
+  try { const t = ac.currentTime + .02; [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, t + i * .09, 1.1, "triangle", .05)); tone(65.4, t, .9, "sine", .12); } catch (e) {}
+}
+function whoosh(){
+  if (!fxOn || !ac) return;
+  try {
+    const t = ac.currentTime + .01, len = .55;
+    const buf = ac.createBuffer(1, Math.floor(ac.sampleRate * len), ac.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+    const src = ac.createBufferSource(); src.buffer = buf;
+    const bp = ac.createBiquadFilter(); bp.type = "bandpass"; bp.Q.value = .9;
+    bp.frequency.setValueAtTime(300, t); bp.frequency.exponentialRampToValueAtTime(3200, t + len);
+    const g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.09, t + .12); g.gain.exponentialRampToValueAtTime(.0001, t + len);
+    src.connect(bp); bp.connect(g); g.connect(ac.destination); src.start(t);
+    tone(1318.5, t + .32, .5, "sine", .035);
+  } catch (e) {}
+}
+
+/* ---------- Panel and rundown ---------- */
+function fmt(st, v){ const n = v === undefined ? st.n : v; const d = st.d || 0; return (st.p || "") + n.toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d}) + (st.s || ""); }
+function statHTML(st){
+  if (st.t) return `<div class="st"><b>${esc(st.t)}</b><span>${esc(st.l)}</span></div>`;
+  return `<div class="st"><b data-n="${st.n}" data-p="${esc(st.p || "")}" data-s="${esc(st.s || "")}" data-d="${st.d || 0}">${esc(fmt(st))}</b><span>${esc(st.l)}</span></div>`;
+}
+function panelHTML(i){
+  const S = SEGS[i];
+  if (S.id === "intro") return `<div class="pin intro"><p class="kick">Orlando, Nov. 10 to 12</p><h2 class="ptitle big">Sitecore Symposium 2026, recapped</h2><p class="pdek">MarketingIQ, new Scrunch tools and a show built around AI discovery, presented by virtual anchor ${esc(ANCHOR)}.</p>${playing ? "" : `<button class="cta" type="button">${PLAY_SVG}<span>Play the recap</span></button>`}</div>`;
+  if (S.id === "outro") return `<div class="pin"><p class="kick">That's the recap</p><h2 class="ptitle">Thanks for watching</h2><ol class="recap" style="grid-template-rows:repeat(${Math.ceil(SEGS.filter(x => !x.id).length / 2)},auto)">${SEGS.filter(x => !x.id).map(x => `<li><svg aria-hidden="true"><use href="#${x.icon}"/></svg>${esc(x.short)}</li>`).join("")}</ol>${playing ? "" : `<button class="cta" type="button">${REPLAY_SVG}<span>Watch again</span></button>`}</div>`;
+  return `<div class="pin"><div class="ptop"><svg class="pic" aria-hidden="true"><use href="#${S.icon}"/></svg><div class="pmeta"><p class="kick">${esc(S.kick)}</p><p class="pdate">${esc(S.date)}</p></div></div><h2 class="ptitle">${esc(S.title)}</h2><div class="stats">${S.stats.map(statHTML).join("")}</div></div>`;
+}
+function countUp(){
+  for (const el of $$("#panel [data-n]")) {
+    const st = {n: +el.dataset.n, p: el.dataset.p, s: el.dataset.s, d: +el.dataset.d};
+    if (reduced) { el.textContent = fmt(st); continue; }
+    const t0 = performance.now(), D = 900;
+    const stp = now => { const k = Math.min(1, (now - t0) / D); const e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(st, st.n * e); if (k < 1) requestAnimationFrame(stp); };
+    requestAnimationFrame(stp);
+  }
+}
+function render(i, anim){
+  const S = SEGS[i], html = panelHTML(i);
+  clearTimeout(panelT);
+  if (anim && !reduced) {
+    panel.classList.remove("in"); panel.classList.add("out");
+    panelT = setTimeout(() => { panel.innerHTML = html; panel.classList.remove("out"); void panel.offsetWidth; panel.classList.add("in"); countUp(); }, 240);
+  } else { panel.innerHTML = html; panel.classList.remove("out"); countUp(); }
+  strap.classList.toggle("off", !S.strap);
+  stage.classList.toggle("namecard", !!S.strap && !isTall());
+  $$("#prog button").forEach((b, k) => { b.setAttribute("aria-current", k === i ? "true" : "false"); b.classList.toggle("done", k < i); });
+  for (const li of $$(".ri")) li.classList.toggle("cur", +li.dataset.i === i);
+}
+function buildProg(){
+  $("#prog").style.gridTemplateColumns = `repeat(${SEGS.length},minmax(0,1fr))`;
+  $("#prog").innerHTML = SEGS.map((S, k) => {
+    const label = S.id ? S.label : `${S.kick}: ${S.title}`;
+    const inner = `<svg aria-hidden="true"><use href="#${S.id === "intro" ? "i-tower" : (S.id === "outro" ? "i-end" : S.icon)}"/></svg>`;
+    return `<button type="button" data-i="${k}" aria-label="${esc(label)}" title="${esc(label)}">${inner}</button>`;
+  }).join("");
+}
+function buildRundown(){
+  $("#rlist").innerHTML = SEGS.map((S, k) => !S.id ? `<li class="ri" data-i="${k}"><button class="rb" type="button" data-i="${k}"><svg class="rn" aria-hidden="true"><use href="#${S.icon}"/></svg><span class="rk">${esc(S.kick)}, ${esc(S.date)}</span><span class="rt">${esc(S.title)}</span><span class="rs">${esc(S.sum)}</span></button><p class="src">Sources: ${S.src.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(", ")}</p></li>` : "").join("");
+}
+
+/* ---------- Playback ---------- */
+function updBtn(){
+  const b = $("#bPlay");
+  const txt = playing ? "Pause" : (finished ? "Watch again" : (seg === 0 && line === 0 ? "Play the recap" : "Resume"));
+  b.innerHTML = (playing ? PAUSE_SVG : (finished ? REPLAY_SVG : PLAY_SVG)) + `<span>${txt}</span>`;
+  b.setAttribute("aria-label", txt);
+}
+function onAir(on){ stage.classList.toggle("on-air", on); $("#airTxt").textContent = on ? "On air" : "Standby"; }
+function later(id, ms, fn){ setTimeout(() => { if (id === runId && playing) fn(); }, ms); }
+function startSeg(i){
+  seg = i; line = 0;
+  const id = ++runId;
+  render(i, true);
+  if (!SEGS[i].id) whoosh(); else sting();
+  react(!SEGS[i].id ? "story" : "intro");
+  setCapIdle("");
+  if (engineNow() === "claude") run();
+  else later(id, reduced ? 300 : 950, run);
+}
+function run(){
+  const id = runId, S = SEGS[seg];
+  if (line >= S.lines.length) {
+    if (seg < SEGS.length - 1) later(id, 650, () => startSeg(seg + 1));
+    else end();
+    return;
+  }
+  if (engineNow() === "claude") { claudeSegment(seg, line, id); return; }
+  speakLine(S.lines[line], () => { if (id !== runId) return; line++; later(id, 320, run); });
+}
+function end(){
+  playing = false; finished = true; runId++;
+  onAir(false); render(seg, false); updBtn();
+  setCapIdle("Thanks for watching. Press Watch again to replay the recap.");
+}
+function play(){
+  unlockAudio(); unlockSpeech();
+  if (finished) { finished = false; seg = 0; line = 0; }
+  playing = true; onAir(true); updBtn();
+  if (clPaused && cl.on && tts) { clPaused = false; tts.resume().catch(() => { runId++; stopSpeech(); run(); }); return; }
+  clPaused = false;
+  if (line === 0) startSeg(seg);
+  else { runId++; run(); }
+}
+function pause(){
+  playing = false; onAir(false); updBtn();
+  if (cl.on && tts) { clPaused = true; tts.pause().catch(() => {}); return; }
+  runId++; stopSpeech();
+}
+function stopAll(){
+  playing = false; finished = false; runId++; stopSpeech();
+  line = 0; onAir(false); render(seg, false); updBtn();
+  setCapIdle("Stopped. Press play to start this segment again.");
+}
+function jump(i){
+  unlockAudio(); finished = false; stopSpeech(); unlockSpeech();
+  playing = true; onAir(true); startSeg(i); updBtn();
+}
+function step(d){
+  const i = Math.max(0, Math.min(SEGS.length - 1, seg + d));
+  finished = false; stopSpeech();
+  if (playing) { unlockSpeech(); startSeg(i); updBtn(); return; }
+  runId++; seg = i; line = 0;
+  render(i, true); react(!SEGS[i].id ? "story" : "intro");
+  setCapIdle("Press play to hear this one.");
+  updBtn();
+}
+function restartLine(){
+  if (!playing) return;
+  runId++; stopSpeech();
+  later(runId, 150, run);
+}
+
+/* ---------- Background: skyline and particles ---------- */
+function palm(x, h, k){
+  const tx = x + k * h * .22, ty = 400 - h, cx = x + k * h * .06, L = h * .36;
+  let d = `M${f1(x - 3.4)} 400Q${f1(cx - 2)} ${f1(400 - h * .55)} ${f1(tx - 1.6)} ${f1(ty)}L${f1(tx + 1.6)} ${f1(ty)}Q${f1(cx + 2.6)} ${f1(400 - h * .55)} ${f1(x + 3.4)} 400Z`;
+  for (const a of [-172, -146, -118, -64, -36, -8, 158, 22]) {
+    const r = a * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    const ex = tx + c * L, ey = ty + s * L * .55 + L * .32, mx = tx + c * L * .5, my = ty + s * L * .5 - L * .16;
+    d += `M${f1(tx)} ${f1(ty)}Q${f1(mx)} ${f1(my)} ${f1(ex)} ${f1(ey)}Q${f1(mx)} ${f1(my + L * .15)} ${f1(tx)} ${f1(ty + 2.2)}Z`;
+  }
+  return `<path d="${d}"/>`;
+}
+function buildCity(){
+  let s = 11;
+  const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  let far = "", near = "", lights = "", x = -20;
+  while (x < 1620) { const w = 30 + r() * 70, h = 70 + r() * 170; far += `<rect x="${f1(x)}" y="${f1(400 - h)}" width="${f1(w)}" height="${f1(h)}"/>`; x += w + 4 + r() * 10; }
+  x = -10;
+  while (x < 1620) {
+    const w = 46 + r() * 90, h = 40 + r() * 150;
+    near += `<rect x="${f1(x)}" y="${f1(400 - h)}" width="${f1(w)}" height="${f1(h)}"/>`;
+    if (r() < .24) { const sx = x + w / 2, sh = 30 + r() * 50; near += `<rect x="${f1(sx - 1.5)}" y="${f1(400 - h - sh)}" width="3" height="${f1(sh)}"/>`; lights += `<circle class="bl" cx="${f1(sx)}" cy="${f1(400 - h - sh)}" r="3.2" style="animation-delay:${(r() * 2).toFixed(2)}s"/>`; }
+    x += w + 6 + r() * 24;
+  }
+  const palms = [[40, 168, .5], [122, 132, -.4], [455, 142, .35], [690, 118, -.3], [1018, 126, .45], [1262, 154, -.35], [1412, 178, .4], [1538, 140, -.5]].map(p => palm(...p)).join("");
+  $("#city").insertAdjacentHTML("beforeend", `<g fill="#0c3340" opacity=".8">${far}</g><g fill="url(#win)" opacity=".55">${far}</g><g fill="#05212a">${near}</g><g fill="url(#win2)" opacity=".85">${near}</g><g fill="#011218">${palms}</g><g fill="#ff5a4a">${lights}</g>`);
+}
+const fx = $("#fx"), ctx = fx.getContext ? fx.getContext("2d") : null;
+let P = [], FW = 0, FH = 0;
+const spr = document.createElement("canvas"); spr.width = spr.height = 32;
+{ const sc = spr.getContext("2d"); if (sc) { const g = sc.createRadialGradient(16, 16, 0, 16, 16, 16); g.addColorStop(0, "rgba(220,252,255,1)"); g.addColorStop(.25, "rgba(143,244,255,.55)"); g.addColorStop(1, "rgba(143,244,255,0)"); sc.fillStyle = g; sc.fillRect(0, 0, 32, 32); } }
+function sizeFx(){
+  if (!ctx) return;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  FW = stage.clientWidth; FH = stage.clientHeight;
+  fx.width = Math.max(1, Math.round(FW * dpr)); fx.height = Math.max(1, Math.round(FH * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  P = Array.from({length: FW < 600 ? 26 : 44}, () => ({x: Math.random() * FW, y: Math.random() * FH, r: 2 + Math.random() * 5, v: 6 + Math.random() * 16, a: .22 + Math.random() * .45, ph: Math.random() * 6.28}));
+}
+function drawFx(t, dt){
+  if (!ctx) return;
+  ctx.clearRect(0, 0, FW, FH);
+  for (const p of P) {
+    p.y -= p.v * dt; p.x += Math.sin(t * .5 + p.ph) * 4 * dt;
+    if (p.y < -10) { p.y = FH + 10; p.x = Math.random() * FW; }
+    ctx.globalAlpha = p.a * (.6 + .4 * Math.sin(t * 1.7 + p.ph));
+    ctx.drawImage(spr, p.x - p.r, p.y - p.r, p.r * 2, p.r * 2);
+  }
+  ctx.globalAlpha = 1;
+}
+const roStage = new ResizeObserver(() => sizeFx());
+roStage.observe(stage);
+
+/* ---------- Loop ---------- */
+let last = performance.now();
+function frame(now){
+  const dt = Math.min(.05, Math.max(0, (now - last) / 1000)); last = now;
+  const t = now / 1000;
+  let ratio = -1;
+  if (cl.on) {
+    talking = playing && cl.state === "speaking" && now - cl.lastPos < 320;
+    if (cl.lastPos) ratio = Math.min(.985, cl.posMs / Math.max(400, cl.est));
+  } else {
+    talking = talk.speaking;
+    if (talking) ratio = talk.bMode ? talk.ratio : Math.min(.985, (now - talk.start) / talk.est);
+  }
+  if (talking) {
+    if (!cl.on && vq.length) { while (vq.length && vq[0].at <= now) { const v = vq.shift(); mt.o = v.o; mt.w = v.w; } }
+    else if (cl.on || !talk.bMode || now - talk.lastB > 420) babble(now);
+  } else { mt.o = .1; mt.w = .7; }
+  if (ratio >= 0) capAt(ratio);
+  m.o += (mt.o - m.o) * Math.min(1, dt * 24);
+  m.w += (mt.w - m.w) * Math.min(1, dt * 16);
+  m.s += ((talking ? .5 : 1) - m.s) * Math.min(1, dt * 4);
+  setMouth(m.o, m.w, m.s);
+  animKai(now, t, dt);
+  if (!reduced) drawFx(t, dt);
+  requestAnimationFrame(frame);
+}
+
+/* ---------- Wiring ---------- */
+function tickClock(){ $("#clock").textContent = new Date().toLocaleTimeString([], {hour: "numeric", minute: "2-digit"}); }
+function bind(){
+  $("#bPlay").addEventListener("click", () => { if (playing) pause(); else play(); });
+  $("#bStop").addEventListener("click", stopAll);
+  $("#bPrev").addEventListener("click", () => step(-1));
+  $("#bNext").addEventListener("click", () => step(1));
+  $("#prog").addEventListener("click", e => { const b = e.target.closest("button"); if (b) jump(+b.dataset.i); });
+  $("#rlist").addEventListener("click", e => { const b = e.target.closest(".rb"); if (!b) return; jump(+b.dataset.i); $("#feed").scrollIntoView({behavior: reduced ? "auto" : "smooth", block: "start"}); });
+  panel.addEventListener("click", e => { if (!e.target.closest(".cta")) return; if (SEGS[seg].id === "outro") jump(0); else play(); });
+  $("#optVoice").addEventListener("change", e => { voiceOn = e.target.checked; voiceBroken = false; claudeDown = false; save(); updateVoiceUI(); restartLine(); });
+  $("#optFx").addEventListener("change", e => { fxOn = e.target.checked; save(); });
+  $("#selVoice").addEventListener("change", e => { choice = e.target.value; picked = true; voiceBroken = false; if (choice.startsWith("claude:")) claudeDown = false; save(); buildVoiceSelect(); restartLine(); });
+  $("#selRate").addEventListener("change", e => {
+    rate = +e.target.value || 1; save();
+    if (tts && tts.setRate) tts.setRate(rate).catch(() => {});
+    if (!cl.on) restartLine();
+  });
+  document.addEventListener("keydown", e => {
+    if (e.target.closest && e.target.closest("input,select,textarea,button,a")) return;
+    if (e.key === " ") { e.preventDefault(); if (playing) pause(); else play(); }
+    else if (e.key === "ArrowRight") step(1);
+    else if (e.key === "ArrowLeft") step(-1);
+  });
+}
+function init(){
+  buildCity();
+  $("#ttrack").innerHTML = TICKER.map(t => `<span>${esc(t)}</span>`).join("").repeat(2);
+  buildProg(); buildRundown();
+  render(0, false);
+  $("#optFx").checked = fxOn;
+  $("#selRate").value = String(rate);
+  if (!$("#selRate").value) { rate = 1; $("#selRate").value = "1"; }
+  if (synth) {
+    loadVoices();
+    if (synth.addEventListener) synth.addEventListener("voiceschanged", loadVoices); else synth.onvoiceschanged = loadVoices;
+    setTimeout(loadVoices, 700); setTimeout(loadVoices, 2000);
+  }
+  buildVoiceSelect();
+  if (window.claude && typeof window.claude.use === "function") {
+    window.claude.use("tts").then(setupTts, () => setupTts(null));
+  } else {
+    $("#sndSlot").classList.add("gone");
+    ttsChecked = true;
+    buildVoiceSelect();
+  }
+  tickClock(); setInterval(tickClock, 15000);
+  bind(); updBtn(); sizeFx();
+  A.blinkAt = performance.now() + 1200;
+  requestAnimationFrame(frame);
+}
+init();
+}
+</script>
+</body>
+</html>
